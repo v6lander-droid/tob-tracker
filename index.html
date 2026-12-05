@@ -125,9 +125,7 @@ function allDeals(){
   return [...remote,...man].map(d=>({...d,status:ovr[d.id]||d.status,overridden:!!ovr[d.id]}));
 }
 const keyDate=d=>d.reportDate||d.withdrawDate||d.filedDate||'';
-
-const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'
-const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'';
+  const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'';
 function priceHtml(code){
   if(!code) return '<span class="na">非上場・コードなし</span>';
   const p=prices[code];
@@ -198,3 +196,5 @@ load();
 </script>
 </body>
 </html>
+  
+  
