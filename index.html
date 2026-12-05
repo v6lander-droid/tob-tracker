@@ -127,3 +127,74 @@ function allDeals(){
 const keyDate=d=>d.reportDate||d.withdrawDate||d.filedDate||'';
 
 const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'
+const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'';
+function priceHtml(code){
+  if(!code) return '<span class="na">非上場・コードなし</span>';
+  const p=prices[code];
+  if(!p||typeof p.price!=='number') return '<span class="na">株価取得不可</span>';
+  let chg='';
+  if(typeof p.prev==='number'&&p.prev>0){
+    const diff=p.price-p.prev, pct=diff/p.prev*100;
+    const cls=diff>0?'up':diff<0?'dn':'';
+    chg=` <small class="${cls}">${diff>0?'+':''}${diff.toLocaleString('ja-JP',{maximumFractionDigits:1})}（${diff>0?'+':''}${pct.toFixed(2)}%）</small>`;
+  }
+  const dt=typeof p.date==='string'?` <small>${esc(p.date.slice(5).replace('-','/'))}</small>`:'';
+  return `${p.price.toLocaleString('ja-JP',{maximumFractionDigits:1})}円${chg}${dt}`;
+}
+function party(role,name,rawCode){
+  const code=validCode(rawCode);
+  const links=code?`<span class="plinks"><a href="https://kabutan.jp/stock/?code=${code}" target="_blank" rel="noopener">株探</a><a href="https://finance.yahoo.co.jp/quote/${code}.T" target="_blank" rel="noopener">Yahoo</a></span>`:'';
+  return `<div class="party"><div class="role">${esc(role)}</div>
+    <div class="pname">${esc(name||'（名称不明）')} ${code?`<span class="code">${code}</span>`:''}</div>
+    <div class="prow"><span class="price">${priceHtml(code)}</span>${links}</div></div>`;
+}
+function render(){
+  const q=$('q').value.trim().toLowerCase();
+  const deals=allDeals().filter(d=>ui.self||!d.selfTender).filter(d=>!q||[d.targetName,d.targetCode,d.buyerName,d.buyerCode].join(' ').toLowerCase().includes(q));
+  for(const s of Object.keys(STATUS)) $('c-'+s).textContent=deals.filter(d=>d.status===s).length;
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.s===ui.tab));
+  const list=deals.filter(d=>d.status===ui.tab).sort((a,b)=>ui.sort==='new'?keyDate(b).localeCompare(keyDate(a)):keyDate(a).localeCompare(keyDate(b)));
+  if(!list.length){$('list').innerHTML='<div class="empty">該当する銘柄はありません</div>';return}
+  $('list').innerHTML=list.map(d=>{
+    const tags=(d.selfTender?'<span class="tag">自社株TOB</span>':'')+(d.manual?'<span class="tag man">手動</span>':'')+(d.overridden?'<span class="tag man">状態変更済</span>':'');
+    const parties=d.selfTender
+      ? party('自社株TOB（自社が自社株を買付）',d.targetName||d.targetEdinet,d.targetCode)
+      : party('買収する側',d.buyerName||d.buyerEdinet,d.buyerCode)+'<div class="arrow">▼ 買収</div>'+party('買収される側',d.targetName||d.targetEdinet,d.targetCode);
+    return `<div class="card">
+      ${tags?`<div class="ttl" style="margin-bottom:6px">${tags}</div>`:''}
+      ${parties}
+      <div class="kv">届出 <span>${fmt(d.filedDate)}</span>${d.reportDate?` → 結果報告 <span>${fmt(d.reportDate)}</span>`:''}${d.withdrawDate?` → 撤回 <span>${fmt(d.withdrawDate)}</span>`:''}</div>
+      <div class="acts">
+        <select data-id="${esc(d.id)}" class="st">${Object.entries(STATUS).map(([k,v])=>`<option value="${k}"${k===d.status?' selected':''}>${v}</option>`).join('')}${d.overridden?'<option value="__reset">自動判定に戻す</option>':''}${d.manual?'<option value="__del">削除</option>':''}</select>
+      </div></div>`;
+  }).join('');
+}
+
+$('list').addEventListener('change',e=>{
+  if(!e.target.classList.contains('st'))return;
+  const id=e.target.dataset.id, v=e.target.value;
+  const man=ls.get(LS_MANUAL,[]), ovr=ls.get(LS_OVR,{});
+  const mi=man.findIndex(m=>m.id===id);
+  if(v==='__del'){if(confirm('削除しますか？')){man.splice(mi,1);ls.set(LS_MANUAL,man)}render();return}
+  if(v==='__reset'){delete ovr[id];ls.set(LS_OVR,ovr);render();return}
+  if(mi>=0){man[mi].status=v;ls.set(LS_MANUAL,man)}
+  else{const base=remote.find(r=>r.id===id);if(base&&base.status===v)delete ovr[id];else ovr[id]=v;ls.set(LS_OVR,ovr)}
+  render();
+});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{ui.tab=t.dataset.s;ls.set(LS_UI,ui);render()});
+$('q').oninput=render;
+$('self').checked=ui.self;$('self').onchange=e=>{ui.self=e.target.checked;ls.set(LS_UI,ui);render()};
+$('sort').value=ui.sort;$('sort').onchange=e=>{ui.sort=e.target.value;ls.set(LS_UI,ui);render()};
+$('reload').onclick=load;
+$('m-add').onclick=()=>{
+  const name=$('m-name').value.trim(); if(!name){alert('対象銘柄名を入力してください');return}
+  const man=ls.get(LS_MANUAL,[]);
+  man.push({id:'manual-'+Date.now(),targetName:name,targetCode:$('m-code').value.trim().toUpperCase(),buyerName:$('m-buyer').value.trim(),buyerCode:$('m-bcode').value.trim().toUpperCase(),filedDate:$('m-date').value||null,status:$('m-status').value,selfTender:false});
+  ls.set(LS_MANUAL,man);
+  ['m-name','m-code','m-buyer','m-bcode','m-date'].forEach(i=>$(i).value='');
+  ui.tab=$('m-status').value;ls.set(LS_UI,ui);render();
+};
+load();
+</script>
+</body>
+</html>
