@@ -45,7 +45,13 @@
   .price small{font-size:11px;color:var(--sub);font-weight:400}
   .up{color:#ff5a5f}.dn{color:#4f8cff}.na{color:var(--sub);font-size:12px;font-weight:400}
   .plinks a{font-size:11px;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:2px 6px;margin-left:4px}
-  .arrow{text-align:center;font-size:12px;color:var(--sub);margin:4px 0}
+  .pair{display:grid;grid-template-columns:1fr 16px 1fr;gap:4px;align-items:stretch}
+  .pair .party{min-width:0;padding:8px}
+  .pair .pname{font-size:14px;overflow-wrap:anywhere}
+  .pair .prow{flex-direction:column;align-items:flex-start;gap:4px}
+  .pair .price{font-size:14px}
+  .pair .plinks a{margin-left:0;margin-right:4px}
+  .arrow{display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--sub)}
   .empty{text-align:center;color:var(--sub);padding:40px 0}
   details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px}
   summary{cursor:pointer;font-size:14px}
@@ -157,7 +163,7 @@ function render(){
     const tags=(d.selfTender?'<span class="tag">自社株TOB</span>':'')+(d.manual?'<span class="tag man">手動</span>':'')+(d.overridden?'<span class="tag man">状態変更済</span>':'');
     const parties=d.selfTender
       ? party('自社株TOB（自社が自社株を買付）',d.targetName||d.targetEdinet,d.targetCode)
-      : party('買収する側',d.buyerName||d.buyerEdinet,d.buyerCode)+'<div class="arrow">▼ 買収</div>'+party('買収される側',d.targetName||d.targetEdinet,d.targetCode);
+      : '<div class="pair">'+party('買収する側',d.buyerName||d.buyerEdinet,d.buyerCode)+'<div class="arrow">▶</div>'+party('買収される側',d.targetName||d.targetEdinet,d.targetCode)+'</div>';
     return `<div class="card">
       ${tags?`<div class="ttl" style="margin-bottom:6px">${tags}</div>`:''}
       ${parties}
@@ -196,5 +202,3 @@ load();
 </script>
 </body>
 </html>
-  
-  
