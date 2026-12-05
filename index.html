@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>TOBトラッカー</title>
+<style>
+  :root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--txt:#e8eaf0;--sub:#9aa3b2;--act:#f5a524;--done:#17c964;--wd:#f31260;--acc:#4f8cff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;font-size:15px;padding-bottom:env(safe-area-inset-bottom)}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 14px 8px;border-bottom:1px solid var(--line)}
+  h1{font-size:18px;margin:0 0 2px;display:flex;justify-content:space-between;align-items:center}
+  .meta{font-size:12px;color:var(--sub)}
+  button{font:inherit;border:none;border-radius:8px;cursor:pointer}
+  .btn{background:var(--acc);color:#fff;padding:6px 12px;font-size:13px}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+  input,select{font:inherit;font-size:16px;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+  .row{display:flex;gap:8px;align-items:center;margin-top:8px}
+  .row input[type=search]{flex:1}
+  .chk{font-size:13px;color:var(--sub);display:flex;gap:4px;align-items:center;white-space:nowrap}
+  .tabs{display:flex;gap:6px;margin-top:10px}
+  .tab{flex:1;background:var(--card);color:var(--sub);padding:9px 4px;font-size:14px;border:1px solid var(--line)}
+  .tab.on[data-s=active]{background:var(--act);color:#000;border-color:var(--act)}
+  .tab.on[data-s=done]{background:var(--done);color:#000;border-color:var(--done)}
+  .tab.on[data-s=withdrawn]{background:var(--wd);color:#fff;border-color:var(--wd)}
+  .tab b{display:block;font-size:18px}
+  main{padding:10px 14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+  .ttl{font-weight:700;font-size:16px;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+  .code{font-size:13px;color:var(--acc);font-weight:600}
+  .tag{font-size:11px;padding:2px 6px;border-radius:6px;background:var(--line);color:var(--sub)}
+  .tag.man{background:#3b2f63;color:#cbb8ff}
+  .kv{font-size:13px;color:var(--sub);margin-top:6px;line-height:1.6}
+  .kv span{color:var(--txt)}
+  .acts{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;align-items:center}
+  .acts a{font-size:12px;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+  .acts select{font-size:13px;padding:4px 6px;margin-left:auto}
+  .party{background:#11141a;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+  .role{font-size:11px;color:var(--sub);margin-bottom:2px}
+  .pname{font-weight:700;font-size:15px;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+  .prow{display:flex;justify-content:space-between;align-items:center;margin-top:4px;gap:6px;flex-wrap:wrap}
+  .price{font-size:15px;font-weight:600}
+  .price small{font-size:11px;color:var(--sub);font-weight:400}
+  .up{color:#ff5a5f}.dn{color:#4f8cff}.na{color:var(--sub);font-size:12px;font-weight:400}
+  .plinks a{font-size:11px;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:2px 6px;margin-left:4px}
+  .arrow{text-align:center;font-size:12px;color:var(--sub);margin:4px 0}
+  .empty{text-align:center;color:var(--sub);padding:40px 0}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px}
+  summary{cursor:pointer;font-size:14px}
+  .form{display:grid;gap:8px;margin-top:10px}
+  .err{color:var(--wd);font-size:13px;margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>TOBトラッカー <button class="btn ghost" id="reload">再読込</button></h1>
+  <div class="meta" id="meta">読み込み中…</div>
+  <div class="row">
+    <input type="search" id="q" placeholder="銘柄名・コード・買付者で検索">
+  </div>
+  <div class="row">
+    <label class="chk"><input type="checkbox" id="self"> 自社株TOBも表示</label>
+    <select id="sort" style="margin-left:auto;font-size:13px;padding:4px 6px">
+      <option value="new">新しい順</option>
+      <option value="old">古い順</option>
+    </select>
+  </div>
+  <div class="tabs">
+    <button class="tab" data-s="active">実施未<b id="c-active">0</b></button>
+    <button class="tab" data-s="done">実施済み<b id="c-done">0</b></button>
+    <button class="tab" data-s="withdrawn">撤回<b id="c-withdrawn">0</b></button>
+  </div>
+</header>
+<main>
+  <details>
+    <summary>＋ 手動で追加（予告TOBなど）</summary>
+    <div class="form">
+      <input id="m-name" placeholder="買収される側の銘柄名（必須）">
+      <input id="m-code" placeholder="買収される側のコード（例 7203）">
+      <input id="m-buyer" placeholder="買収する側の名前">
+      <input id="m-bcode" placeholder="買収する側のコード（非上場なら空欄）">
+      <input id="m-date" type="date">
+      <select id="m-status">
+        <option value="active">実施未</option>
+        <option value="done">実施済み</option>
+        <option value="withdrawn">撤回</option>
+      </select>
+      <button class="btn" id="m-add">追加</button>
+    </div>
+  </details>
+  <div id="list"></div>
+</main>
+
+<script>
+const LS_MANUAL='tob_manual', LS_OVR='tob_override', LS_UI='tob_ui';
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const STATUS={active:'実施未',done:'実施済み',withdrawn:'撤回'};
+let remote=[], prices={}, ui=ls.get(LS_UI,{tab:'active',self:false,sort:'new'});
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d=>d?esc(String(d).replace(/^(\d{4})-(\d\d)-(\d\d)$/,'$1/$2/$3')):'—';
+
+async function load(){
+  $('meta').textContent='読み込み中…';
+  try{
+    const r=await fetch('data/tob.json?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    const j=await r.json();
+    remote=j.deals||[];
+    prices=j.prices||{};
+    const u=j.updatedAt?new Date(j.updatedAt).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'—';
+    $('meta').textContent=`最終更新 ${u}（EDINET ${fmt(j.lastDate)}分まで）`;
+  }catch(e){
+    remote=[];prices={};
+    $('meta').innerHTML='自動取得データなし（手動追加のみ表示）<div class="err">data/tob.json を読めませんでした: '+esc(e.message)+'</div>';
+  }
+  render();
+}
+
+function allDeals(){
+  const ovr=ls.get(LS_OVR,{});
+  const man=ls.get(LS_MANUAL,[]).map(m=>({...m,manual:true}));
+  return [...remote,...man].map(d=>({...d,status:ovr[d.id]||d.status,overridden:!!ovr[d.id]}));
+}
+const keyDate=d=>d.reportDate||d.withdrawDate||d.filedDate||'';
+
+const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'
