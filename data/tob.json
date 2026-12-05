@@ -1,0 +1,2177 @@
+{
+ "updatedAt": "2026-12-05T22:57:12.166Z",
+ "lastDate": "2026-12-04",
+ "deals": [
+  {
+   "id": "E30598|E33622",
+   "targetEdinet": "E30598",
+   "targetName": "株式会社東武住販",
+   "targetCode": "3297",
+   "buyerEdinet": "E33622",
+   "buyerName": "株式会社カチタス",
+   "selfTender": false,
+   "filedDate": "2026-10-14",
+   "reportDate": "2026-12-04",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z7ZQ",
+     "kind": "filing",
+     "date": "2026-10-14"
+    },
+    {
+     "docID": "S100ZM4D",
+     "kind": "report",
+     "date": "2026-12-04"
+    }
+   ],
+   "buyerCode": "8919"
+  },
+  {
+   "id": "E01262|E01262",
+   "targetEdinet": "E01262",
+   "targetName": "大阪製鐵株式会社",
+   "targetCode": "5449",
+   "buyerEdinet": "E01262",
+   "buyerName": "大阪製鐵株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-05",
+   "reportDate": "2026-12-04",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100ZC3J",
+     "kind": "filing",
+     "date": "2026-11-05"
+    },
+    {
+     "docID": "S100ZM3R",
+     "kind": "report",
+     "date": "2026-12-04"
+    }
+   ],
+   "buyerCode": "5449"
+  },
+  {
+   "id": "E05147|E42303",
+   "targetEdinet": "E05147",
+   "targetName": "株式会社電通総研",
+   "targetCode": "4812",
+   "buyerEdinet": "E42303",
+   "buyerName": "合同会社ＶＩＣ",
+   "selfTender": false,
+   "filedDate": "2026-11-02",
+   "reportDate": "2026-12-03",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100ZB6X",
+     "kind": "filing",
+     "date": "2026-11-02"
+    },
+    {
+     "docID": "S100ZLTU",
+     "kind": "report",
+     "date": "2026-12-03"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E00073|E00073",
+   "targetEdinet": "E00073",
+   "targetName": "株式会社中電工",
+   "targetCode": "1941",
+   "buyerEdinet": "E00073",
+   "buyerName": "株式会社中電工",
+   "selfTender": true,
+   "filedDate": "2026-11-02",
+   "reportDate": "2026-12-02",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100ZBA1",
+     "kind": "filing",
+     "date": "2026-11-02"
+    },
+    {
+     "docID": "S100ZIV3",
+     "kind": "report",
+     "date": "2026-12-02"
+    }
+   ],
+   "buyerCode": "1941"
+  },
+  {
+   "id": "E04239|E04235",
+   "targetEdinet": "E04239",
+   "targetName": "ＮＳユナイテッド海運株式会社",
+   "targetCode": "9110",
+   "buyerEdinet": "E04235",
+   "buyerName": "日本郵船株式会社",
+   "selfTender": false,
+   "filedDate": "2026-12-01",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZL2Y",
+     "kind": "filing",
+     "date": "2026-12-01"
+    }
+   ],
+   "buyerCode": "9101"
+  },
+  {
+   "id": "E21553|E06125",
+   "targetEdinet": "E21553",
+   "targetName": "株式会社データホライゾン",
+   "targetCode": "3628",
+   "buyerEdinet": "E06125",
+   "buyerName": "日本生命保険相互会社",
+   "selfTender": false,
+   "filedDate": "2026-12-01",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZL6F",
+     "kind": "filing",
+     "date": "2026-12-01"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E05024|E00523",
+   "targetEdinet": "E05024",
+   "targetName": "株式会社　リソー教育グループ",
+   "targetCode": "4714",
+   "buyerEdinet": "E00523",
+   "buyerName": "ヒューリック株式会社",
+   "selfTender": false,
+   "filedDate": "2026-10-14",
+   "reportDate": "2026-11-27",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z81Y",
+     "kind": "filing",
+     "date": "2026-10-14"
+    },
+    {
+     "docID": "S100ZKPW",
+     "kind": "report",
+     "date": "2026-11-27"
+    }
+   ],
+   "buyerCode": "3003"
+  },
+  {
+   "id": "E01602|E01602",
+   "targetEdinet": "E01602",
+   "targetName": "株式会社ジェイテクト",
+   "targetCode": "6473",
+   "buyerEdinet": "E01602",
+   "buyerName": "株式会社ジェイテクト",
+   "selfTender": true,
+   "filedDate": "2026-11-26",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZK8T",
+     "kind": "filing",
+     "date": "2026-11-26"
+    }
+   ],
+   "buyerCode": "6473"
+  },
+  {
+   "id": "E05425|E05425",
+   "targetEdinet": "E05425",
+   "targetName": "エムスリー株式会社",
+   "targetCode": "2413",
+   "buyerEdinet": "E05425",
+   "buyerName": "エムスリー株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-24",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZJKA",
+     "kind": "filing",
+     "date": "2026-11-24"
+    }
+   ],
+   "buyerCode": "2413"
+  },
+  {
+   "id": "E35928|E42398",
+   "targetEdinet": "E35928",
+   "targetName": "株式会社Ｉ－ｎｅ",
+   "targetCode": "4933",
+   "buyerEdinet": "E42398",
+   "buyerName": "ジャンボ株式会社",
+   "selfTender": false,
+   "filedDate": "2026-11-24",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZJJD",
+     "kind": "filing",
+     "date": "2026-11-24"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E05020|E42378",
+   "targetEdinet": "E05020",
+   "targetName": "株式会社ＫｅｙＨｏｌｄｅｒ",
+   "targetCode": "4712",
+   "buyerEdinet": "E42378",
+   "buyerName": "株式会社ＨＹＢＥＪＡＰＡＮ",
+   "selfTender": false,
+   "filedDate": "2026-11-19",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZIYG",
+     "kind": "filing",
+     "date": "2026-11-19"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E02086|E02086",
+   "targetEdinet": "E02086",
+   "targetName": "株式会社バッファロー",
+   "targetCode": "6676",
+   "buyerEdinet": "E02086",
+   "buyerName": "株式会社バッファロー",
+   "selfTender": true,
+   "filedDate": "2026-11-19",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZJ0R",
+     "kind": "filing",
+     "date": "2026-11-19"
+    }
+   ],
+   "buyerCode": "6676"
+  },
+  {
+   "id": "E37198|E37198",
+   "targetEdinet": "E37198",
+   "targetName": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社",
+   "targetCode": "7133",
+   "buyerEdinet": "E37198",
+   "buyerName": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-18",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZI7P",
+     "kind": "filing",
+     "date": "2026-11-18"
+    }
+   ],
+   "buyerCode": "7133"
+  },
+  {
+   "id": "E00903|E00903",
+   "targetEdinet": "E00903",
+   "targetName": "ａｒｔｉｅｎｃｅ株式会社",
+   "targetCode": "4634",
+   "buyerEdinet": "E00903",
+   "buyerName": "ａｒｔｉｅｎｃｅ株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-16",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZHYV",
+     "kind": "filing",
+     "date": "2026-11-16"
+    }
+   ],
+   "buyerCode": "4634"
+  },
+  {
+   "id": "E32682|E00143",
+   "targetEdinet": "E32682",
+   "targetName": "株式会社岐阜造園",
+   "targetCode": "1438",
+   "buyerEdinet": "E00143",
+   "buyerName": "積水ハウス株式会社",
+   "selfTender": false,
+   "filedDate": "2026-11-16",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZHXZ",
+     "kind": "filing",
+     "date": "2026-11-16"
+    }
+   ],
+   "buyerCode": "1928"
+  },
+  {
+   "id": "E05233|E05233",
+   "targetEdinet": "E05233",
+   "targetName": "株式会社ＣＥホールディングス",
+   "targetCode": "4320",
+   "buyerEdinet": "E05233",
+   "buyerName": "株式会社ＣＥホールディングス",
+   "selfTender": true,
+   "filedDate": "2026-11-16",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZI4K",
+     "kind": "filing",
+     "date": "2026-11-16"
+    }
+   ],
+   "buyerCode": "4320"
+  },
+  {
+   "id": "E03275|E42389",
+   "targetEdinet": "E03275",
+   "targetName": "ワタミ株式会社",
+   "targetCode": "7522",
+   "buyerEdinet": "E42389",
+   "buyerName": "株式会社Ｗｉｓｄｏｍ",
+   "selfTender": false,
+   "filedDate": "2026-11-16",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZI5J",
+     "kind": "filing",
+     "date": "2026-11-16"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E00130|E32429",
+   "targetEdinet": "E00130",
+   "targetName": "株式会社　森組",
+   "targetCode": "1853",
+   "buyerEdinet": "E32429",
+   "buyerName": "旭化成ホームズ株式会社",
+   "selfTender": false,
+   "filedDate": "2026-11-13",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZHL9",
+     "kind": "filing",
+     "date": "2026-11-13"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E01765|E01765",
+   "targetEdinet": "E01765",
+   "targetName": "日本電気株式会社",
+   "targetCode": "6701",
+   "buyerEdinet": "E01765",
+   "buyerName": "日本電気株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-13",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZHMY",
+     "kind": "filing",
+     "date": "2026-11-13"
+    }
+   ],
+   "buyerCode": "6701"
+  },
+  {
+   "id": "E36896|E42212",
+   "targetEdinet": "E36896",
+   "targetName": "株式会社プロジェクトホールディングス",
+   "targetCode": "9246",
+   "buyerEdinet": "E42212",
+   "buyerName": "ＴＸ１株式会社",
+   "selfTender": false,
+   "filedDate": "2026-09-29",
+   "reportDate": "2026-11-12",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z4YA",
+     "kind": "filing",
+     "date": "2026-09-29"
+    },
+    {
+     "docID": "S100ZGOD",
+     "kind": "report",
+     "date": "2026-11-12"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E31754|E42401",
+   "targetEdinet": "E31754",
+   "targetName": "アイビーシー株式会社",
+   "targetCode": "3920",
+   "buyerEdinet": "E42401",
+   "buyerName": "ＯＰＩ・ＩＴホールディングス株式会社",
+   "selfTender": false,
+   "filedDate": "2026-11-12",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZGI2",
+     "kind": "filing",
+     "date": "2026-11-12"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E02832|E03083",
+   "targetEdinet": "E02832",
+   "targetName": "アルビス株式会社",
+   "targetCode": "7475",
+   "buyerEdinet": "E03083",
+   "buyerName": "株式会社ライフコーポレーション",
+   "selfTender": false,
+   "filedDate": "2026-09-09",
+   "reportDate": "2026-11-11",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z19I",
+     "kind": "filing",
+     "date": "2026-09-09"
+    },
+    {
+     "docID": "S100ZFD0",
+     "kind": "report",
+     "date": "2026-11-11"
+    }
+   ],
+   "buyerCode": "8194"
+  },
+  {
+   "id": "E37198|E42224",
+   "targetEdinet": "E37198",
+   "targetName": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社",
+   "targetCode": "7133",
+   "buyerEdinet": "E42224",
+   "buyerName": "株式会社ＪＧ４４",
+   "selfTender": false,
+   "filedDate": "2026-09-28",
+   "reportDate": "2026-11-11",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z4NC",
+     "kind": "filing",
+     "date": "2026-09-28"
+    },
+    {
+     "docID": "S100ZFAK",
+     "kind": "report",
+     "date": "2026-11-11"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E01817|E42361",
+   "targetEdinet": "E01817",
+   "targetName": "北陸電気工業株式会社",
+   "targetCode": "6989",
+   "buyerEdinet": "E42361",
+   "buyerName": "株式会社ＢＣＪ－１１６",
+   "selfTender": false,
+   "filedDate": "2026-11-11",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZEYW",
+     "kind": "filing",
+     "date": "2026-11-11"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E01529|E42331",
+   "targetEdinet": "E01529",
+   "targetName": "株式会社加地テック",
+   "targetCode": "6391",
+   "buyerEdinet": "E42331",
+   "buyerName": "ＣＳＲＩ１７号株式会社",
+   "selfTender": false,
+   "filedDate": "2026-11-11",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZBXF",
+     "kind": "filing",
+     "date": "2026-11-11"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E01891|E42335",
+   "targetEdinet": "E01891",
+   "targetName": "大黒屋ホールディングス株式会社",
+   "targetCode": "6993",
+   "buyerEdinet": "E42335",
+   "buyerName": "合同会社広大",
+   "selfTender": false,
+   "filedDate": "2026-11-10",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZE5V",
+     "kind": "filing",
+     "date": "2026-11-10"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E00721|E39213",
+   "targetEdinet": "E00721",
+   "targetName": "株式会社昭文社ホールディングス",
+   "targetCode": "9475",
+   "buyerEdinet": "E39213",
+   "buyerName": "株式会社ＭＳＥ",
+   "selfTender": false,
+   "filedDate": "2026-11-09",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZD8K",
+     "kind": "filing",
+     "date": "2026-11-09"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E37143|E37143",
+   "targetEdinet": "E37143",
+   "targetName": "株式会社アップガレージグループ",
+   "targetCode": "7134",
+   "buyerEdinet": "E37143",
+   "buyerName": "株式会社アップガレージグループ",
+   "selfTender": true,
+   "filedDate": "2026-11-09",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZDBM",
+     "kind": "filing",
+     "date": "2026-11-09"
+    }
+   ],
+   "buyerCode": "7134"
+  },
+  {
+   "id": "E00010|E42355",
+   "targetEdinet": "E00010",
+   "targetName": "株式会社ホーブ",
+   "targetCode": "1382",
+   "buyerEdinet": "E42355",
+   "buyerName": "株式会社髙橋企画",
+   "selfTender": false,
+   "filedDate": "2026-11-09",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZDDZ",
+     "kind": "filing",
+     "date": "2026-11-09"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E26444|E03450",
+   "targetEdinet": "E26444",
+   "targetName": "株式会社チャーム・ケア・コーポレーション",
+   "targetCode": "6062",
+   "buyerEdinet": "E03450",
+   "buyerName": "シップヘルスケアホールディングス株式会社",
+   "selfTender": false,
+   "filedDate": "2026-11-09",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZDFA",
+     "kind": "filing",
+     "date": "2026-11-09"
+    }
+   ],
+   "buyerCode": "3360"
+  },
+  {
+   "id": "E01906|E02024",
+   "targetEdinet": "E01906",
+   "targetName": "株式会社日本抵抗器製作所",
+   "targetCode": "6977",
+   "buyerEdinet": "E02024",
+   "buyerName": "株式会社フェローテック",
+   "selfTender": false,
+   "filedDate": "2026-09-18",
+   "reportDate": "2026-11-06",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z392",
+     "kind": "filing",
+     "date": "2026-09-18"
+    },
+    {
+     "docID": "S100ZCT1",
+     "kind": "report",
+     "date": "2026-11-06"
+    }
+   ],
+   "buyerCode": "6890"
+  },
+  {
+   "id": "E02144|E02144",
+   "targetEdinet": "E02144",
+   "targetName": "トヨタ自動車株式会社",
+   "targetCode": "7203",
+   "buyerEdinet": "E02144",
+   "buyerName": "トヨタ自動車株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-06",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZCQU",
+     "kind": "filing",
+     "date": "2026-11-06"
+    }
+   ],
+   "buyerCode": "7203"
+  },
+  {
+   "id": "E03943|E41939",
+   "targetEdinet": "E03943",
+   "targetName": "株式会社レオパレス２１",
+   "targetCode": "8848",
+   "buyerEdinet": "E41939",
+   "buyerName": "株式会社Ｋ８９１",
+   "selfTender": false,
+   "filedDate": "2026-09-15",
+   "reportDate": "2026-11-02",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z28J",
+     "kind": "filing",
+     "date": "2026-09-15"
+    },
+    {
+     "docID": "S100ZB6Z",
+     "kind": "report",
+     "date": "2026-11-02"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E37147|E38042",
+   "targetEdinet": "E37147",
+   "targetName": "グローバルセキュリティエキスパート株式会社",
+   "targetCode": "4417",
+   "buyerEdinet": "E38042",
+   "buyerName": "アクセンチュア株式会社",
+   "selfTender": false,
+   "filedDate": "2026-11-02",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZB9M",
+     "kind": "filing",
+     "date": "2026-11-02"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E05269|E42307",
+   "targetEdinet": "E05269",
+   "targetName": "ブロードメディア株式会社",
+   "targetCode": "4347",
+   "buyerEdinet": "E42307",
+   "buyerName": "株式会社ＮＳＳＫ－ＥＰＳＩＬＯＮ１",
+   "selfTender": false,
+   "filedDate": "2026-10-30",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100ZB0W",
+     "kind": "filing",
+     "date": "2026-10-30"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E33242|E42161",
+   "targetEdinet": "E33242",
+   "targetName": "シェアリングテクノロジー株式会社",
+   "targetCode": "3989",
+   "buyerEdinet": "E42161",
+   "buyerName": "ＭＰ－２６０６株式会社",
+   "selfTender": false,
+   "filedDate": "2026-09-10",
+   "reportDate": "2026-10-28",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z1G9",
+     "kind": "filing",
+     "date": "2026-09-10"
+    },
+    {
+     "docID": "S100ZABN",
+     "kind": "report",
+     "date": "2026-10-28"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E37603|E42220",
+   "targetEdinet": "E37603",
+   "targetName": "サークレイス株式会社",
+   "targetCode": "5029",
+   "buyerEdinet": "E42220",
+   "buyerName": "ＨＨＨ１合同会社",
+   "selfTender": false,
+   "filedDate": "2026-10-23",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100Z9PA",
+     "kind": "filing",
+     "date": "2026-10-23"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E35163|E41014",
+   "targetEdinet": "E35163",
+   "targetName": "ＢＡＳＥ株式会社",
+   "targetCode": "4477",
+   "buyerEdinet": "E41014",
+   "buyerName": "ＳＢＩＮＭ合同会社",
+   "selfTender": false,
+   "filedDate": "2026-08-31",
+   "reportDate": "2026-10-22",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YZOD",
+     "kind": "filing",
+     "date": "2026-08-31"
+    },
+    {
+     "docID": "S100Z9B5",
+     "kind": "report",
+     "date": "2026-10-22"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E34321|E41975",
+   "targetEdinet": "E34321",
+   "targetName": "イーソル株式会社",
+   "targetCode": "4420",
+   "buyerEdinet": "E41975",
+   "buyerName": "株式会社ＢＣＪ－１１０",
+   "selfTender": false,
+   "filedDate": "2026-09-02",
+   "reportDate": "2026-10-20",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z05W",
+     "kind": "filing",
+     "date": "2026-09-02"
+    },
+    {
+     "docID": "S100Z95D",
+     "kind": "report",
+     "date": "2026-10-20"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E02414|E41186",
+   "targetEdinet": "E02414",
+   "targetName": "株式会社シード",
+   "targetCode": "7743",
+   "buyerEdinet": "E41186",
+   "buyerName": "ラックスシェア・プレシジョン・ケイマン・リミテッド",
+   "selfTender": false,
+   "filedDate": "2026-08-27",
+   "reportDate": "2026-10-14",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YZ5A",
+     "kind": "filing",
+     "date": "2026-08-27"
+    },
+    {
+     "docID": "S100Z82H",
+     "kind": "report",
+     "date": "2026-10-14"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E25870|E42081",
+   "targetEdinet": "E25870",
+   "targetName": "株式会社ＪＰＭＣ",
+   "targetCode": "3276",
+   "buyerEdinet": "E42081",
+   "buyerName": "株式会社Ａｍｓｔｅｒｄａｍ１",
+   "selfTender": false,
+   "filedDate": "2026-08-04",
+   "reportDate": "2026-10-06",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YU5H",
+     "kind": "filing",
+     "date": "2026-08-04"
+    },
+    {
+     "docID": "S100Z6MI",
+     "kind": "report",
+     "date": "2026-10-06"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E37133|E42050",
+   "targetEdinet": "E37133",
+   "targetName": "株式会社ボードルア",
+   "targetCode": "4413",
+   "buyerEdinet": "E42050",
+   "buyerName": "ビーシーピーイー　ネオン　ケイマン　エルピー",
+   "selfTender": false,
+   "filedDate": "2026-08-19",
+   "reportDate": "2026-10-06",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YXP7",
+     "kind": "filing",
+     "date": "2026-08-19"
+    },
+    {
+     "docID": "S100Z6N1",
+     "kind": "report",
+     "date": "2026-10-06"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E34684|E42031",
+   "targetEdinet": "E34684",
+   "targetName": "サンケイリアルエステート投資法人",
+   "targetCode": "",
+   "buyerEdinet": "E42031",
+   "buyerName": "株式会社シティインデックスフィフス",
+   "selfTender": false,
+   "filedDate": "2026-09-28",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100Z4GE",
+     "kind": "filing",
+     "date": "2026-09-28"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E27655|E42069",
+   "targetEdinet": "E27655",
+   "targetName": "株式会社デジタルハーツホールディングス",
+   "targetCode": "3676",
+   "buyerEdinet": "E42069",
+   "buyerName": "株式会社Ｓａｎｄｂｏｘ",
+   "selfTender": false,
+   "filedDate": "2026-08-07",
+   "reportDate": "2026-09-25",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YVGF",
+     "kind": "filing",
+     "date": "2026-08-07"
+    },
+    {
+     "docID": "S100Z47M",
+     "kind": "report",
+     "date": "2026-09-25"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E05233|E42064",
+   "targetEdinet": "E05233",
+   "targetName": "株式会社ＣＥホールディングス",
+   "targetCode": "4320",
+   "buyerEdinet": "E42064",
+   "buyerName": "ＳＫ－０３株式会社",
+   "selfTender": false,
+   "filedDate": "2026-08-06",
+   "reportDate": "2026-09-18",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YUXZ",
+     "kind": "filing",
+     "date": "2026-08-06"
+    },
+    {
+     "docID": "S100Z3E1",
+     "kind": "report",
+     "date": "2026-09-18"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E00433|E42191",
+   "targetEdinet": "E00433",
+   "targetName": "かどや製油株式会社",
+   "targetCode": "2612",
+   "buyerEdinet": "E42191",
+   "buyerName": "株式会社ＩＴＧ－Ｇホールディングス",
+   "selfTender": false,
+   "filedDate": "2026-09-15",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100Z2EF",
+     "kind": "filing",
+     "date": "2026-09-15"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E05033|E08955",
+   "targetEdinet": "E05033",
+   "targetName": "フューチャー株式会社",
+   "targetCode": "4722",
+   "buyerEdinet": "E08955",
+   "buyerName": "合同会社キーウェスト・ネットワーク",
+   "selfTender": false,
+   "filedDate": "2026-07-30",
+   "reportDate": "2026-09-11",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YT8Y",
+     "kind": "filing",
+     "date": "2026-07-30"
+    },
+    {
+     "docID": "S100Z1WU",
+     "kind": "report",
+     "date": "2026-09-11"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E03252|E40786",
+   "targetEdinet": "E03252",
+   "targetName": "株式会社ＣＡＰＩＴＡ",
+   "targetCode": "7462",
+   "buyerEdinet": "E40786",
+   "buyerName": "株式会社桃の木",
+   "selfTender": false,
+   "filedDate": "2026-08-14",
+   "reportDate": "2026-09-11",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YWPE",
+     "kind": "filing",
+     "date": "2026-08-14"
+    },
+    {
+     "docID": "S100Z1RR",
+     "kind": "report",
+     "date": "2026-09-11"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E02835|E02835",
+   "targetEdinet": "E02835",
+   "targetName": "アズワン株式会社",
+   "targetCode": "7476",
+   "buyerEdinet": "E02835",
+   "buyerName": "アズワン株式会社",
+   "selfTender": true,
+   "filedDate": "2026-08-10",
+   "reportDate": "2026-09-08",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YVRY",
+     "kind": "filing",
+     "date": "2026-08-10"
+    },
+    {
+     "docID": "S100Z0EY",
+     "kind": "report",
+     "date": "2026-09-08"
+    }
+   ],
+   "buyerCode": "7476"
+  },
+  {
+   "id": "E02497|E02497",
+   "targetEdinet": "E02497",
+   "targetName": "伊藤忠商事株式会社",
+   "targetCode": "8001",
+   "buyerEdinet": "E02497",
+   "buyerName": "伊藤忠商事株式会社",
+   "selfTender": true,
+   "filedDate": "2026-08-04",
+   "reportDate": "2026-09-02",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YU44",
+     "kind": "filing",
+     "date": "2026-08-04"
+    },
+    {
+     "docID": "S100Z031",
+     "kind": "report",
+     "date": "2026-09-02"
+    }
+   ],
+   "buyerCode": "8001"
+  },
+  {
+   "id": "E03276|E40971",
+   "targetEdinet": "E03276",
+   "targetName": "アールビバン株式会社",
+   "targetCode": "7523",
+   "buyerEdinet": "E40971",
+   "buyerName": "株式会社Ｏｒｓａｙ",
+   "selfTender": false,
+   "filedDate": "2026-07-13",
+   "reportDate": "2026-08-26",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YQAY",
+     "kind": "filing",
+     "date": "2026-07-13"
+    },
+    {
+     "docID": "S100YYVR",
+     "kind": "report",
+     "date": "2026-08-26"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E37595|E04011",
+   "targetEdinet": "E37595",
+   "targetName": "株式会社ストレージ王",
+   "targetCode": "2997",
+   "buyerEdinet": "E04011",
+   "buyerName": "エリアリンク株式会社",
+   "selfTender": false,
+   "filedDate": "2026-07-09",
+   "reportDate": "2026-08-24",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YPRD",
+     "kind": "filing",
+     "date": "2026-07-09"
+    },
+    {
+     "docID": "S100YYDW",
+     "kind": "report",
+     "date": "2026-08-24"
+    }
+   ],
+   "buyerCode": "8914"
+  },
+  {
+   "id": "E32381|E41930",
+   "targetEdinet": "E32381",
+   "targetName": "サツドラホールディングス株式会社",
+   "targetCode": "3544",
+   "buyerEdinet": "E41930",
+   "buyerName": "テラ株式会社",
+   "selfTender": false,
+   "filedDate": "2026-06-22",
+   "reportDate": "2026-08-04",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YGLD",
+     "kind": "filing",
+     "date": "2026-06-22"
+    },
+    {
+     "docID": "S100YU25",
+     "kind": "report",
+     "date": "2026-08-04"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E02664|E02676",
+   "targetEdinet": "E02664",
+   "targetName": "新光商事株式会社",
+   "targetCode": "",
+   "buyerEdinet": "E02676",
+   "buyerName": "加賀電子株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-08-04",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YU4J",
+     "kind": "report",
+     "date": "2026-08-04"
+    }
+   ],
+   "buyerCode": "8154"
+  },
+  {
+   "id": "E02798|E02584",
+   "targetEdinet": "E02798",
+   "targetName": "株式会社　山大",
+   "targetCode": "",
+   "buyerEdinet": "E02584",
+   "buyerName": "ナイス株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-08-04",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YU4I",
+     "kind": "report",
+     "date": "2026-08-04"
+    }
+   ],
+   "buyerCode": "8089"
+  },
+  {
+   "id": "E34093|E08955",
+   "targetEdinet": "E34093",
+   "targetName": "",
+   "targetCode": "",
+   "buyerEdinet": "E08955",
+   "buyerName": "合同会社キーウェスト・ネットワーク",
+   "selfTender": false,
+   "filedDate": "2026-07-30",
+   "reportDate": null,
+   "withdrawDate": null,
+   "status": "active",
+   "docs": [
+    {
+     "docID": "S100YT8Y",
+     "kind": "filing",
+     "date": "2026-07-30"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E02185|E41785",
+   "targetEdinet": "E02185",
+   "targetName": "株式会社メタルアート",
+   "targetCode": "5644",
+   "buyerEdinet": "E41785",
+   "buyerName": "Ｇｅｒｂｅｒａ　ｈｏｌｄｉｎｇｓ株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-29",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YSTP",
+     "kind": "report",
+     "date": "2026-07-29"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E25148|E41934",
+   "targetEdinet": "E25148",
+   "targetName": "株式会社ジェイ・エス・ビー",
+   "targetCode": "3480",
+   "buyerEdinet": "E41934",
+   "buyerName": "Ｕｒｓａ４株式会社",
+   "selfTender": false,
+   "filedDate": "2026-06-15",
+   "reportDate": "2026-07-28",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YBSE",
+     "kind": "filing",
+     "date": "2026-06-15"
+    },
+    {
+     "docID": "S100YSPG",
+     "kind": "report",
+     "date": "2026-07-28"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E05143|E41737",
+   "targetEdinet": "E05143",
+   "targetName": "オリコン株式会社",
+   "targetCode": "",
+   "buyerEdinet": "E41737",
+   "buyerName": "メディア株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-15",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YQUH",
+     "kind": "report",
+     "date": "2026-07-15"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E05676|E05467",
+   "targetEdinet": "E05676",
+   "targetName": "ｎｍｓホールディングス株式会社",
+   "targetCode": "",
+   "buyerEdinet": "E05467",
+   "buyerName": "株式会社ワールドホールディングス",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-13",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YQAQ",
+     "kind": "report",
+     "date": "2026-07-13"
+    }
+   ],
+   "buyerCode": "2429"
+  },
+  {
+   "id": "E04855|E02205",
+   "targetEdinet": "E04855",
+   "targetName": "株式会社両毛システムズ",
+   "targetCode": "",
+   "buyerEdinet": "E02205",
+   "buyerName": "株式会社ミツバ",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-09",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YPT5",
+     "kind": "report",
+     "date": "2026-07-09"
+    }
+   ],
+   "buyerCode": "7280"
+  },
+  {
+   "id": "E02691|E02632",
+   "targetEdinet": "E02691",
+   "targetName": "株式会社ＰＡＬＴＡＣ",
+   "targetCode": "",
+   "buyerEdinet": "E02632",
+   "buyerName": "株式会社メディパルホールディングス",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-08",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YPIT",
+     "kind": "report",
+     "date": "2026-07-08"
+    }
+   ],
+   "buyerCode": "7459"
+  },
+  {
+   "id": "E02569|E00075",
+   "targetEdinet": "E02569",
+   "targetName": "株式会社弘電社",
+   "targetCode": "",
+   "buyerEdinet": "E00075",
+   "buyerName": "株式会社きんでん",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-07",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YPAQ",
+     "kind": "report",
+     "date": "2026-07-07"
+    }
+   ],
+   "buyerCode": "1944"
+  },
+  {
+   "id": "E31905|E40729",
+   "targetEdinet": "E31905",
+   "targetName": "あんしん保証株式会社",
+   "targetCode": "",
+   "buyerEdinet": "E40729",
+   "buyerName": "ムニノバホールディングス株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-03",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YOR2",
+     "kind": "report",
+     "date": "2026-07-03"
+    }
+   ],
+   "buyerCode": "547A"
+  },
+  {
+   "id": "E36172|E38187",
+   "targetEdinet": "E36172",
+   "targetName": "株式会社グローバルインフォメーション",
+   "targetCode": "",
+   "buyerEdinet": "E38187",
+   "buyerName": "株式会社ユーザベース",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-07-02",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YOG3",
+     "kind": "report",
+     "date": "2026-07-02"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E35289|E05081",
+   "targetEdinet": "E35289",
+   "targetName": "株式会社ジモティー",
+   "targetCode": "",
+   "buyerEdinet": "E05081",
+   "buyerName": "カルチュア・コンビニエンス・クラブ株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-30",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YNKC",
+     "kind": "report",
+     "date": "2026-06-30"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E25282|E41390",
+   "targetEdinet": "E25282",
+   "targetName": "日本ドライケミカル株式会社",
+   "targetCode": "1909",
+   "buyerEdinet": "E41390",
+   "buyerName": "ＴＣＧ２５１１株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-30",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YNS1",
+     "kind": "report",
+     "date": "2026-06-30"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E01245|E01239",
+   "targetEdinet": "E01245",
+   "targetName": "東北特殊鋼株式会社",
+   "targetCode": "",
+   "buyerEdinet": "E01239",
+   "buyerName": "大同特殊鋼株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-30",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YNSH",
+     "kind": "report",
+     "date": "2026-06-30"
+    }
+   ],
+   "buyerCode": "5471"
+  },
+  {
+   "id": "E21381|E32200",
+   "targetEdinet": "E21381",
+   "targetName": "株式会社サニーサイドアップグループ",
+   "targetCode": "",
+   "buyerEdinet": "E32200",
+   "buyerName": "株式会社アカツキ",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-25",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YKZQ",
+     "kind": "report",
+     "date": "2026-06-25"
+    }
+   ],
+   "buyerCode": "3932"
+  },
+  {
+   "id": "E03166|E03166",
+   "targetEdinet": "E03166",
+   "targetName": "株式会社マキヤ",
+   "targetCode": "9890",
+   "buyerEdinet": "E03166",
+   "buyerName": "株式会社マキヤ",
+   "selfTender": true,
+   "filedDate": null,
+   "reportDate": "2026-06-24",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YJRT",
+     "kind": "report",
+     "date": "2026-06-24"
+    }
+   ],
+   "buyerCode": "9890"
+  },
+  {
+   "id": "E02845|E41803",
+   "targetEdinet": "E02845",
+   "targetName": "日新商事株式会社",
+   "targetCode": "",
+   "buyerEdinet": "E41803",
+   "buyerName": "株式会社ＥＤＩＡＮＤ",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-23",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YHZ3",
+     "kind": "report",
+     "date": "2026-06-23"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E01081|E01081",
+   "targetEdinet": "E01081",
+   "targetName": "ＪＸ金属株式会社",
+   "targetCode": "5016",
+   "buyerEdinet": "E01081",
+   "buyerName": "ＪＸ金属株式会社",
+   "selfTender": true,
+   "filedDate": null,
+   "reportDate": "2026-06-18",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YDUW",
+     "kind": "report",
+     "date": "2026-06-18"
+    }
+   ],
+   "buyerCode": "5016"
+  },
+  {
+   "id": "E00776|E00776",
+   "targetEdinet": "E00776",
+   "targetName": "信越化学工業株式会社",
+   "targetCode": "4063",
+   "buyerEdinet": "E00776",
+   "buyerName": "信越化学工業株式会社",
+   "selfTender": true,
+   "filedDate": null,
+   "reportDate": "2026-06-18",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YEDO",
+     "kind": "report",
+     "date": "2026-06-18"
+    }
+   ],
+   "buyerCode": "4063"
+  },
+  {
+   "id": "E02448|E41612",
+   "targetEdinet": "E02448",
+   "targetName": "シンポ株式会社",
+   "targetCode": "",
+   "buyerEdinet": "E41612",
+   "buyerName": "ヤマタケ総業株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-16",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YCOV",
+     "kind": "report",
+     "date": "2026-06-16"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E35560|E35741",
+   "targetEdinet": "E35560",
+   "targetName": "株式会社松屋アールアンドディ",
+   "targetCode": "",
+   "buyerEdinet": "E35741",
+   "buyerName": "オムロンヘルスケア株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-16",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YCPC",
+     "kind": "report",
+     "date": "2026-06-16"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E00165|E41820",
+   "targetEdinet": "E00165",
+   "targetName": "株式会社ＲＩＳＥ",
+   "targetCode": "8836",
+   "buyerEdinet": "E41820",
+   "buyerName": "ＪＴＭホールディングス株式会社",
+   "selfTender": false,
+   "filedDate": null,
+   "reportDate": "2026-06-15",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YBQ7",
+     "kind": "report",
+     "date": "2026-06-15"
+    }
+   ],
+   "buyerCode": ""
+  },
+  {
+   "id": "E02241|E02241",
+   "targetEdinet": "E02241",
+   "targetName": "田中精密工業株式会社",
+   "targetCode": "7218",
+   "buyerEdinet": "E02241",
+   "buyerName": "田中精密工業株式会社",
+   "selfTender": true,
+   "filedDate": null,
+   "reportDate": "2026-06-12",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YBBC",
+     "kind": "report",
+     "date": "2026-06-12"
+    }
+   ],
+   "buyerCode": "7218"
+  },
+  {
+   "id": "E02221|E02221",
+   "targetEdinet": "E02221",
+   "targetName": "株式会社エフ・シー・シー",
+   "targetCode": "7296",
+   "buyerEdinet": "E02221",
+   "buyerName": "株式会社エフ・シー・シー",
+   "selfTender": true,
+   "filedDate": null,
+   "reportDate": "2026-06-11",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YASV",
+     "kind": "report",
+     "date": "2026-06-11"
+    }
+   ],
+   "buyerCode": "7296"
+  },
+  {
+   "id": "E04425|E04425",
+   "targetEdinet": "E04425",
+   "targetName": "ＫＤＤＩ株式会社",
+   "targetCode": "9433",
+   "buyerEdinet": "E04425",
+   "buyerName": "ＫＤＤＩ株式会社",
+   "selfTender": true,
+   "filedDate": null,
+   "reportDate": "2026-06-10",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100YA4R",
+     "kind": "report",
+     "date": "2026-06-10"
+    }
+   ],
+   "buyerCode": "9433"
+  }
+ ],
+ "prices": {
+  "1382": {
+   "price": 1137,
+   "prev": 1136,
+   "date": "2026-12-04"
+  },
+  "1438": {
+   "price": 2759,
+   "prev": 2760,
+   "date": "2026-12-04"
+  },
+  "1853": {
+   "price": 563,
+   "prev": 562,
+   "date": "2026-12-04"
+  },
+  "1909": {
+   "price": 3700,
+   "prev": null,
+   "date": "2026-09-11"
+  },
+  "1928": {
+   "price": 3376,
+   "prev": 3400,
+   "date": "2026-12-04"
+  },
+  "1941": {
+   "price": 5410,
+   "prev": 5470,
+   "date": "2026-12-04"
+  },
+  "1944": {
+   "price": 6285,
+   "prev": 6361,
+   "date": "2026-12-04"
+  },
+  "2413": {
+   "price": 1688.5,
+   "prev": 1709.5,
+   "date": "2026-12-04"
+  },
+  "2429": {
+   "price": 3020,
+   "prev": 3045,
+   "date": "2026-12-04"
+  },
+  "2612": {
+   "price": 3245,
+   "prev": 3190,
+   "date": "2026-12-04"
+  },
+  "2997": {
+   "price": 1326,
+   "prev": 1326,
+   "date": "2026-12-04"
+  },
+  "3003": {
+   "price": 1939,
+   "prev": 1960.5,
+   "date": "2026-12-04"
+  },
+  "3276": {
+   "price": 2247,
+   "prev": 2247,
+   "date": "2026-12-04"
+  },
+  "3297": {
+   "price": 1970,
+   "prev": 1970,
+   "date": "2026-12-04"
+  },
+  "3360": {
+   "price": 2429,
+   "prev": 2426,
+   "date": "2026-12-04"
+  },
+  "3544": {
+   "price": 1249,
+   "prev": null,
+   "date": "2026-11-24"
+  },
+  "3628": {
+   "price": 1862,
+   "prev": 1863,
+   "date": "2026-12-04"
+  },
+  "3676": {
+   "price": 1053,
+   "prev": 1052,
+   "date": "2026-12-04"
+  },
+  "3920": {
+   "price": 1487,
+   "prev": 1487,
+   "date": "2026-12-04"
+  },
+  "3932": {
+   "price": 1457,
+   "prev": 1486,
+   "date": "2026-12-04"
+  },
+  "3989": {
+   "price": 1532,
+   "prev": 1533,
+   "date": "2026-12-04"
+  },
+  "4063": {
+   "price": 5979,
+   "prev": 6186,
+   "date": "2026-12-04"
+  },
+  "4320": {
+   "price": 1635,
+   "prev": 1635,
+   "date": "2026-12-04"
+  },
+  "4347": {
+   "price": 2495,
+   "prev": 2495,
+   "date": "2026-12-04"
+  },
+  "4413": {
+   "price": 2942,
+   "prev": 2942,
+   "date": "2026-12-04"
+  },
+  "4417": {
+   "price": 8500,
+   "prev": 8500,
+   "date": "2026-12-04"
+  },
+  "4420": {
+   "price": 810,
+   "prev": 810,
+   "date": "2026-12-04"
+  },
+  "4477": {
+   "price": 265,
+   "prev": 275,
+   "date": "2026-12-04"
+  },
+  "4634": {
+   "price": 5020,
+   "prev": 5120,
+   "date": "2026-12-04"
+  },
+  "4712": {
+   "price": 1080,
+   "prev": 1085,
+   "date": "2026-12-04"
+  },
+  "4714": {
+   "price": 291,
+   "prev": 292,
+   "date": "2026-12-04"
+  },
+  "4722": {
+   "price": 2433,
+   "prev": 2432,
+   "date": "2026-12-04"
+  },
+  "4812": {
+   "price": 2875,
+   "prev": 2868,
+   "date": "2026-12-04"
+  },
+  "4933": {
+   "price": 2242,
+   "prev": 2241,
+   "date": "2026-12-04"
+  },
+  "5016": {
+   "price": 2033,
+   "prev": 2223,
+   "date": "2026-12-04"
+  },
+  "5029": {
+   "price": 1990,
+   "prev": 2016,
+   "date": "2026-12-04"
+  },
+  "5449": {
+   "price": 2306,
+   "prev": 2306,
+   "date": "2026-12-04"
+  },
+  "5471": {
+   "price": 1834.5,
+   "prev": 1918,
+   "date": "2026-12-04"
+  },
+  "5644": {
+   "price": 7200,
+   "prev": 7160,
+   "date": "2026-12-04"
+  },
+  "6062": {
+   "price": 1966,
+   "prev": 1966,
+   "date": "2026-12-04"
+  },
+  "6391": {
+   "price": 7940,
+   "prev": 7930,
+   "date": "2026-12-04"
+  },
+  "6473": {
+   "price": 2003,
+   "prev": 2071,
+   "date": "2026-12-04"
+  },
+  "6676": {
+   "price": 3405,
+   "prev": 3425,
+   "date": "2026-12-04"
+  },
+  "6701": {
+   "price": 5179,
+   "prev": 5052,
+   "date": "2026-12-04"
+  },
+  "6890": {
+   "price": 6751,
+   "prev": 7365,
+   "date": "2026-12-04"
+  },
+  "6977": {
+   "price": 1875,
+   "prev": 1875,
+   "date": "2026-12-03"
+  },
+  "6989": {
+   "price": 4170,
+   "prev": 4175,
+   "date": "2026-12-04"
+  },
+  "6993": {
+   "price": 57,
+   "prev": 58,
+   "date": "2026-12-04"
+  },
+  "7133": {
+   "price": 2077,
+   "prev": 2077,
+   "date": "2026-12-04"
+  },
+  "7134": {
+   "price": 1390,
+   "prev": 1392,
+   "date": "2026-12-04"
+  },
+  "7203": {
+   "price": 3474,
+   "prev": 3447,
+   "date": "2026-12-04"
+  },
+  "7218": {
+   "price": 1136,
+   "prev": 1201,
+   "date": "2026-12-04"
+  },
+  "7280": {
+   "price": 1119,
+   "prev": 1131,
+   "date": "2026-12-04"
+  },
+  "7296": {
+   "price": 4330,
+   "prev": 4310,
+   "date": "2026-12-04"
+  },
+  "7459": {
+   "price": 3289,
+   "prev": 3254,
+   "date": "2026-12-04"
+  },
+  "7462": {
+   "price": 358,
+   "prev": 361,
+   "date": "2026-12-04"
+  },
+  "7475": {
+   "price": 3730,
+   "prev": 3735,
+   "date": "2026-12-04"
+  },
+  "7476": {
+   "price": 2422,
+   "prev": 2409,
+   "date": "2026-12-04"
+  },
+  "7522": {
+   "price": 1281,
+   "prev": 1281,
+   "date": "2026-12-04"
+  },
+  "7523": {
+   "price": 1884,
+   "prev": null,
+   "date": "2026-11-10"
+  },
+  "7743": {
+   "price": 787,
+   "prev": 787,
+   "date": "2026-12-04"
+  },
+  "8001": {
+   "price": 2356,
+   "prev": 2360.5,
+   "date": "2026-12-04"
+  },
+  "8089": {
+   "price": 1838,
+   "prev": 1855,
+   "date": "2026-12-04"
+  },
+  "8154": {
+   "price": 5100,
+   "prev": 5230,
+   "date": "2026-12-04"
+  },
+  "8194": {
+   "price": 2742,
+   "prev": 2702,
+   "date": "2026-12-04"
+  },
+  "8836": {
+   "price": 22,
+   "prev": 23,
+   "date": "2026-12-04"
+  },
+  "8848": {
+   "price": 988,
+   "prev": 989,
+   "date": "2026-12-04"
+  },
+  "8914": {
+   "price": 774,
+   "prev": 789,
+   "date": "2026-12-04"
+  },
+  "8919": {
+   "price": 2840,
+   "prev": 2854,
+   "date": "2026-12-04"
+  },
+  "9101": {
+   "price": 6923,
+   "prev": 6985,
+   "date": "2026-12-04"
+  },
+  "9110": {
+   "price": 10590,
+   "prev": 10590,
+   "date": "2026-12-04"
+  },
+  "9246": {
+   "price": 2182,
+   "prev": 2180,
+   "date": "2026-12-04"
+  },
+  "9433": {
+   "price": 2802,
+   "prev": 2818.5,
+   "date": "2026-12-04"
+  },
+  "9475": {
+   "price": 750,
+   "prev": 750,
+   "date": "2026-12-04"
+  },
+  "9890": {
+   "price": 1510,
+   "prev": 1517,
+   "date": "2026-12-04"
+  },
+  "547A": {
+   "price": 385,
+   "prev": 394,
+   "date": "2026-12-04"
+  }
+ }
+}
