@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T22:57:12.166Z",
+ "updatedAt": "2026-12-06T00:39:10.002Z",
  "lastDate": "2026-12-04",
  "deals": [
   {
@@ -26,7 +26,13 @@
      "date": "2026-12-04"
     }
    ],
-   "buyerCode": "8919"
+   "buyerCode": "8919",
+   "parsedDocs": [
+    "S100Z7ZQ"
+   ],
+   "tobPrice": 2000,
+   "tobEnd": "2026-12-03",
+   "tobStart": "2026-10-14"
   },
   {
    "id": "E01262|E01262",
@@ -52,7 +58,13 @@
      "date": "2026-12-04"
     }
    ],
-   "buyerCode": "5449"
+   "buyerCode": "5449",
+   "parsedDocs": [
+    "S100ZC3J"
+   ],
+   "tobPrice": 2100,
+   "tobEnd": "2027-01-31",
+   "tobStart": "2026-11-05"
   },
   {
    "id": "E05147|E42303",
@@ -78,7 +90,13 @@
      "date": "2026-12-03"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZB6X"
+   ],
+   "tobPrice": 2880,
+   "tobEnd": "2026-12-02",
+   "tobStart": "2026-11-02"
   },
   {
    "id": "E00073|E00073",
@@ -104,7 +122,13 @@
      "date": "2026-12-02"
     }
    ],
-   "buyerCode": "1941"
+   "buyerCode": "1941",
+   "parsedDocs": [
+    "S100ZBA1"
+   ],
+   "tobPrice": 4614,
+   "tobEnd": "2026-12-01",
+   "tobStart": "2026-11-02"
   },
   {
    "id": "E04239|E04235",
@@ -125,7 +149,13 @@
      "date": "2026-12-01"
     }
    ],
-   "buyerCode": "9101"
+   "buyerCode": "9101",
+   "parsedDocs": [
+    "S100ZL2Y"
+   ],
+   "tobPrice": 10600,
+   "tobEnd": "2027-01-04",
+   "tobStart": "2026-12-01"
   },
   {
    "id": "E21553|E06125",
@@ -146,7 +176,13 @@
      "date": "2026-12-01"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZL6F"
+   ],
+   "tobPrice": 1869,
+   "tobEnd": "2027-01-18",
+   "tobStart": "2026-12-01"
   },
   {
    "id": "E05024|E00523",
@@ -172,7 +208,13 @@
      "date": "2026-11-27"
     }
    ],
-   "buyerCode": "3003"
+   "buyerCode": "3003",
+   "parsedDocs": [
+    "S100Z81Y"
+   ],
+   "tobPrice": 295,
+   "tobEnd": "2026-11-26",
+   "tobStart": "2026-10-14"
   },
   {
    "id": "E01602|E01602",
@@ -193,7 +235,13 @@
      "date": "2026-11-26"
     }
    ],
-   "buyerCode": "6473"
+   "buyerCode": "6473",
+   "parsedDocs": [
+    "S100ZK8T"
+   ],
+   "tobPrice": 1733,
+   "tobEnd": "2026-12-23",
+   "tobStart": "2026-11-26"
   },
   {
    "id": "E05425|E05425",
@@ -214,7 +262,13 @@
      "date": "2026-11-24"
     }
    ],
-   "buyerCode": "2413"
+   "buyerCode": "2413",
+   "parsedDocs": [
+    "S100ZJKA"
+   ],
+   "tobPrice": 1619,
+   "tobEnd": "2026-12-21",
+   "tobStart": "2026-11-24"
   },
   {
    "id": "E35928|E42398",
@@ -233,9 +287,21 @@
      "docID": "S100ZJJD",
      "kind": "filing",
      "date": "2026-11-24"
+    },
+    {
+     "docID": "S100ZKVE",
+     "kind": "amend",
+     "date": "2026-11-30"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZJJD",
+    "S100ZKVE"
+   ],
+   "tobPrice": 2248,
+   "tobEnd": "2027-01-08",
+   "tobStart": "2026-11-24"
   },
   {
    "id": "E05020|E42378",
@@ -256,7 +322,13 @@
      "date": "2026-11-19"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZIYG"
+   ],
+   "tobPrice": 1200,
+   "tobEnd": "2027-01-06",
+   "tobStart": "2026-11-19"
   },
   {
    "id": "E02086|E02086",
@@ -277,7 +349,13 @@
      "date": "2026-11-19"
     }
    ],
-   "buyerCode": "6676"
+   "buyerCode": "6676",
+   "parsedDocs": [
+    "S100ZJ0R"
+   ],
+   "tobPrice": 3016,
+   "tobEnd": "2019-09-02",
+   "tobStart": "2019-08-05"
   },
   {
    "id": "E37198|E37198",
@@ -298,7 +376,13 @@
      "date": "2026-11-18"
     }
    ],
-   "buyerCode": "7133"
+   "buyerCode": "7133",
+   "parsedDocs": [
+    "S100ZI7P"
+   ],
+   "tobPrice": 1466,
+   "tobEnd": "2026-12-16",
+   "tobStart": "2026-11-18"
   },
   {
    "id": "E00903|E00903",
@@ -319,7 +403,13 @@
      "date": "2026-11-16"
     }
    ],
-   "buyerCode": "4634"
+   "buyerCode": "4634",
+   "parsedDocs": [
+    "S100ZHYV"
+   ],
+   "tobPrice": 4383,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-11-16"
   },
   {
    "id": "E32682|E00143",
@@ -340,7 +430,13 @@
      "date": "2026-11-16"
     }
    ],
-   "buyerCode": "1928"
+   "buyerCode": "1928",
+   "parsedDocs": [
+    "S100ZHXZ"
+   ],
+   "tobPrice": 2770,
+   "tobEnd": "2027-01-13",
+   "tobStart": "2026-11-16"
   },
   {
    "id": "E05233|E05233",
@@ -361,7 +457,13 @@
      "date": "2026-11-16"
     }
    ],
-   "buyerCode": "4320"
+   "buyerCode": "4320",
+   "parsedDocs": [
+    "S100ZI4K"
+   ],
+   "tobPrice": 1501,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-11-16"
   },
   {
    "id": "E03275|E42389",
@@ -382,7 +484,13 @@
      "date": "2026-11-16"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZI5J"
+   ],
+   "tobPrice": 1284,
+   "tobEnd": "2026-12-28",
+   "tobStart": "2026-11-16"
   },
   {
    "id": "E00130|E32429",
@@ -403,7 +511,13 @@
      "date": "2026-11-13"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZHL9"
+   ],
+   "tobPrice": 564,
+   "tobEnd": "2027-01-07",
+   "tobStart": "2026-11-13"
   },
   {
    "id": "E01765|E01765",
@@ -424,7 +538,13 @@
      "date": "2026-11-13"
     }
    ],
-   "buyerCode": "6701"
+   "buyerCode": "6701",
+   "parsedDocs": [
+    "S100ZHMY"
+   ],
+   "tobPrice": 3462,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-11-13"
   },
   {
    "id": "E36896|E42212",
@@ -450,7 +570,13 @@
      "date": "2026-11-12"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z4YA"
+   ],
+   "tobPrice": 2200,
+   "tobEnd": "2028-11-21",
+   "tobStart": "2020-11-22"
   },
   {
    "id": "E31754|E42401",
@@ -471,7 +597,13 @@
      "date": "2026-11-12"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZGI2"
+   ],
+   "tobPrice": 1490,
+   "tobEnd": "2026-12-24",
+   "tobStart": "2026-11-12"
   },
   {
    "id": "E02832|E03083",
@@ -497,7 +629,13 @@
      "date": "2026-11-11"
     }
    ],
-   "buyerCode": "8194"
+   "buyerCode": "8194",
+   "parsedDocs": [
+    "S100Z19I"
+   ],
+   "tobPrice": 3780,
+   "tobEnd": "2026-11-10",
+   "tobStart": "2026-09-09"
   },
   {
    "id": "E37198|E42224",
@@ -523,7 +661,13 @@
      "date": "2026-11-11"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z4NC"
+   ],
+   "tobPrice": 2110,
+   "tobEnd": "2026-11-10",
+   "tobStart": "2026-09-28"
   },
   {
    "id": "E01817|E42361",
@@ -544,7 +688,13 @@
      "date": "2026-11-11"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZEYW"
+   ],
+   "tobPrice": 4180,
+   "tobEnd": "2026-12-23",
+   "tobStart": "2026-11-11"
   },
   {
    "id": "E01529|E42331",
@@ -565,7 +715,13 @@
      "date": "2026-11-11"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZBXF"
+   ],
+   "tobPrice": 7957,
+   "tobEnd": "2026-12-23",
+   "tobStart": "2026-11-11"
   },
   {
    "id": "E01891|E42335",
@@ -586,7 +742,13 @@
      "date": "2026-11-10"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZE5V"
+   ],
+   "tobPrice": 31,
+   "tobEnd": "2026-12-08",
+   "tobStart": "2026-11-10"
   },
   {
    "id": "E00721|E39213",
@@ -607,7 +769,13 @@
      "date": "2026-11-09"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZD8K"
+   ],
+   "tobPrice": 752,
+   "tobEnd": "2026-12-21",
+   "tobStart": "2026-11-09"
   },
   {
    "id": "E37143|E37143",
@@ -628,7 +796,13 @@
      "date": "2026-11-09"
     }
    ],
-   "buyerCode": "7134"
+   "buyerCode": "7134",
+   "parsedDocs": [
+    "S100ZDBM"
+   ],
+   "tobPrice": 1197,
+   "tobEnd": "2026-12-07",
+   "tobStart": "2026-11-09"
   },
   {
    "id": "E00010|E42355",
@@ -649,7 +823,13 @@
      "date": "2026-11-09"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZDDZ"
+   ],
+   "tobPrice": 1140,
+   "tobEnd": "2026-12-21",
+   "tobStart": "2026-11-09"
   },
   {
    "id": "E26444|E03450",
@@ -670,7 +850,13 @@
      "date": "2026-11-09"
     }
    ],
-   "buyerCode": "3360"
+   "buyerCode": "3360",
+   "parsedDocs": [
+    "S100ZDFA"
+   ],
+   "tobPrice": 1970,
+   "tobEnd": "2026-12-21",
+   "tobStart": "2026-11-09"
   },
   {
    "id": "E01906|E02024",
@@ -696,7 +882,13 @@
      "date": "2026-11-06"
     }
    ],
-   "buyerCode": "6890"
+   "buyerCode": "6890",
+   "parsedDocs": [
+    "S100Z392"
+   ],
+   "tobPrice": 1901,
+   "tobEnd": "2026-11-05",
+   "tobStart": "2026-09-18"
   },
   {
    "id": "E02144|E02144",
@@ -717,7 +909,13 @@
      "date": "2026-11-06"
     }
    ],
-   "buyerCode": "7203"
+   "buyerCode": "7203",
+   "parsedDocs": [
+    "S100ZCQU"
+   ],
+   "tobPrice": 2725,
+   "tobEnd": "2024-08-26",
+   "tobStart": "2024-07-24"
   },
   {
    "id": "E03943|E41939",
@@ -743,7 +941,13 @@
      "date": "2026-11-02"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z28J"
+   ],
+   "tobPrice": 1000,
+   "tobEnd": "2026-10-30",
+   "tobStart": "2026-09-15"
   },
   {
    "id": "E37147|E38042",
@@ -764,7 +968,13 @@
      "date": "2026-11-02"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZB9M"
+   ],
+   "tobPrice": 8500,
+   "tobEnd": "2026-12-15",
+   "tobStart": "2026-11-02"
   },
   {
    "id": "E05269|E42307",
@@ -785,7 +995,13 @@
      "date": "2026-10-30"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZB0W"
+   ],
+   "tobPrice": 2500,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-10-30"
   },
   {
    "id": "E33242|E42161",
@@ -811,7 +1027,13 @@
      "date": "2026-10-28"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z1G9"
+   ],
+   "tobPrice": 1550,
+   "tobEnd": "2026-10-27",
+   "tobStart": "2026-09-10"
   },
   {
    "id": "E37603|E42220",
@@ -832,7 +1054,13 @@
      "date": "2026-10-23"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z9PA"
+   ],
+   "tobPrice": 2020,
+   "tobEnd": "2026-12-07",
+   "tobStart": "2026-10-23"
   },
   {
    "id": "E35163|E41014",
@@ -858,7 +1086,13 @@
      "date": "2026-10-22"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YZOD"
+   ],
+   "tobPrice": 340,
+   "tobEnd": "2026-09-30",
+   "tobStart": "2026-08-31"
   },
   {
    "id": "E34321|E41975",
@@ -884,7 +1118,13 @@
      "date": "2026-10-20"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z05W"
+   ],
+   "tobPrice": 820,
+   "tobEnd": "2026-10-19",
+   "tobStart": "2026-09-02"
   },
   {
    "id": "E02414|E41186",
@@ -910,7 +1150,13 @@
      "date": "2026-10-14"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YZ5A"
+   ],
+   "tobPrice": 795,
+   "tobEnd": "2026-10-13",
+   "tobStart": "2026-08-27"
   },
   {
    "id": "E25870|E42081",
@@ -936,7 +1182,13 @@
      "date": "2026-10-06"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YU5H"
+   ],
+   "tobPrice": 2250,
+   "tobEnd": "2026-09-15",
+   "tobStart": "2026-08-04"
   },
   {
    "id": "E37133|E42050",
@@ -962,7 +1214,13 @@
      "date": "2026-10-06"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YXP7"
+   ],
+   "tobPrice": 2970,
+   "tobEnd": "2026-10-05",
+   "tobStart": "2026-08-19"
   },
   {
    "id": "E34684|E42031",
@@ -981,9 +1239,20 @@
      "docID": "S100Z4GE",
      "kind": "filing",
      "date": "2026-09-28"
+    },
+    {
+     "docID": "S100ZKXL",
+     "kind": "amend",
+     "date": "2026-11-30"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z4GE",
+    "S100ZKXL"
+   ],
+   "tobEnd": "2025-11-30",
+   "tobStart": "2026-09-28"
   },
   {
    "id": "E27655|E42069",
@@ -1009,7 +1278,13 @@
      "date": "2026-09-25"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YVGF"
+   ],
+   "tobPrice": 1060,
+   "tobEnd": "2026-09-24",
+   "tobStart": "2026-08-07"
   },
   {
    "id": "E05233|E42064",
@@ -1035,7 +1310,13 @@
      "date": "2026-09-18"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YUXZ"
+   ],
+   "tobPrice": 1650,
+   "tobEnd": "2026-09-17",
+   "tobStart": "2026-08-06"
   },
   {
    "id": "E00433|E42191",
@@ -1056,7 +1337,13 @@
      "date": "2026-09-15"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z2EF"
+   ],
+   "tobPrice": 2514,
+   "tobEnd": "2026-10-30",
+   "tobStart": "2026-09-15"
   },
   {
    "id": "E05033|E08955",
@@ -1082,7 +1369,13 @@
      "date": "2026-09-11"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YT8Y"
+   ],
+   "tobPrice": 2451,
+   "tobEnd": "2026-09-10",
+   "tobStart": "2026-07-30"
   },
   {
    "id": "E03252|E40786",
@@ -1108,7 +1401,13 @@
      "date": "2026-09-11"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YWPE"
+   ],
+   "tobPrice": 250,
+   "tobEnd": "2026-09-10",
+   "tobStart": "2026-08-14"
   },
   {
    "id": "E02835|E02835",
@@ -1134,7 +1433,13 @@
      "date": "2026-09-08"
     }
    ],
-   "buyerCode": "7476"
+   "buyerCode": "7476",
+   "parsedDocs": [
+    "S100YVRY"
+   ],
+   "tobPrice": 2151,
+   "tobEnd": "2026-09-07",
+   "tobStart": "2026-08-10"
   },
   {
    "id": "E02497|E02497",
@@ -1160,7 +1465,13 @@
      "date": "2026-09-02"
     }
    ],
-   "buyerCode": "8001"
+   "buyerCode": "8001",
+   "parsedDocs": [
+    "S100YU44"
+   ],
+   "tobPrice": 1813,
+   "tobEnd": "2026-09-01",
+   "tobStart": "2026-08-04"
   },
   {
    "id": "E03276|E40971",
@@ -1186,7 +1497,13 @@
      "date": "2026-08-26"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YQAY"
+   ],
+   "tobPrice": 1900,
+   "tobEnd": "2026-08-25",
+   "tobStart": "2026-07-13"
   },
   {
    "id": "E37595|E04011",
@@ -1212,7 +1529,13 @@
      "date": "2026-08-24"
     }
    ],
-   "buyerCode": "8914"
+   "buyerCode": "8914",
+   "parsedDocs": [
+    "S100YPRD"
+   ],
+   "tobPrice": 1340,
+   "tobEnd": "2026-08-21",
+   "tobStart": "2026-07-09"
   },
   {
    "id": "E32381|E41930",
@@ -1238,7 +1561,13 @@
      "date": "2026-08-04"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YGLD"
+   ],
+   "tobPrice": 1220,
+   "tobEnd": "2026-08-03",
+   "tobStart": "2026-06-22"
   },
   {
    "id": "E02664|E02676",
@@ -1259,7 +1588,8 @@
      "date": "2026-08-04"
     }
    ],
-   "buyerCode": "8154"
+   "buyerCode": "8154",
+   "parsedDocs": []
   },
   {
    "id": "E02798|E02584",
@@ -1280,7 +1610,8 @@
      "date": "2026-08-04"
     }
    ],
-   "buyerCode": "8089"
+   "buyerCode": "8089",
+   "parsedDocs": []
   },
   {
    "id": "E34093|E08955",
@@ -1301,7 +1632,13 @@
      "date": "2026-07-30"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YT8Y"
+   ],
+   "tobPrice": 2451,
+   "tobEnd": "2026-09-10",
+   "tobStart": "2026-07-30"
   },
   {
    "id": "E02185|E41785",
@@ -1322,7 +1659,8 @@
      "date": "2026-07-29"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E25148|E41934",
@@ -1348,7 +1686,13 @@
      "date": "2026-07-28"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100YBSE"
+   ],
+   "tobPrice": 9000,
+   "tobEnd": "2026-07-27",
+   "tobStart": "2026-06-15"
   },
   {
    "id": "E05143|E41737",
@@ -1369,7 +1713,8 @@
      "date": "2026-07-15"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E05676|E05467",
@@ -1390,7 +1735,8 @@
      "date": "2026-07-13"
     }
    ],
-   "buyerCode": "2429"
+   "buyerCode": "2429",
+   "parsedDocs": []
   },
   {
    "id": "E04855|E02205",
@@ -1411,7 +1757,8 @@
      "date": "2026-07-09"
     }
    ],
-   "buyerCode": "7280"
+   "buyerCode": "7280",
+   "parsedDocs": []
   },
   {
    "id": "E02691|E02632",
@@ -1432,7 +1779,8 @@
      "date": "2026-07-08"
     }
    ],
-   "buyerCode": "7459"
+   "buyerCode": "7459",
+   "parsedDocs": []
   },
   {
    "id": "E02569|E00075",
@@ -1453,7 +1801,8 @@
      "date": "2026-07-07"
     }
    ],
-   "buyerCode": "1944"
+   "buyerCode": "1944",
+   "parsedDocs": []
   },
   {
    "id": "E31905|E40729",
@@ -1474,7 +1823,8 @@
      "date": "2026-07-03"
     }
    ],
-   "buyerCode": "547A"
+   "buyerCode": "547A",
+   "parsedDocs": []
   },
   {
    "id": "E36172|E38187",
@@ -1495,7 +1845,8 @@
      "date": "2026-07-02"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E35289|E05081",
@@ -1516,7 +1867,8 @@
      "date": "2026-06-30"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E25282|E41390",
@@ -1537,7 +1889,8 @@
      "date": "2026-06-30"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E01245|E01239",
@@ -1558,7 +1911,8 @@
      "date": "2026-06-30"
     }
    ],
-   "buyerCode": "5471"
+   "buyerCode": "5471",
+   "parsedDocs": []
   },
   {
    "id": "E21381|E32200",
@@ -1579,7 +1933,8 @@
      "date": "2026-06-25"
     }
    ],
-   "buyerCode": "3932"
+   "buyerCode": "3932",
+   "parsedDocs": []
   },
   {
    "id": "E03166|E03166",
@@ -1600,7 +1955,8 @@
      "date": "2026-06-24"
     }
    ],
-   "buyerCode": "9890"
+   "buyerCode": "9890",
+   "parsedDocs": []
   },
   {
    "id": "E02845|E41803",
@@ -1621,7 +1977,8 @@
      "date": "2026-06-23"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E01081|E01081",
@@ -1642,7 +1999,8 @@
      "date": "2026-06-18"
     }
    ],
-   "buyerCode": "5016"
+   "buyerCode": "5016",
+   "parsedDocs": []
   },
   {
    "id": "E00776|E00776",
@@ -1663,7 +2021,8 @@
      "date": "2026-06-18"
     }
    ],
-   "buyerCode": "4063"
+   "buyerCode": "4063",
+   "parsedDocs": []
   },
   {
    "id": "E02448|E41612",
@@ -1684,7 +2043,8 @@
      "date": "2026-06-16"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E35560|E35741",
@@ -1705,7 +2065,8 @@
      "date": "2026-06-16"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E00165|E41820",
@@ -1726,7 +2087,8 @@
      "date": "2026-06-15"
     }
    ],
-   "buyerCode": ""
+   "buyerCode": "",
+   "parsedDocs": []
   },
   {
    "id": "E02241|E02241",
@@ -1747,7 +2109,8 @@
      "date": "2026-06-12"
     }
    ],
-   "buyerCode": "7218"
+   "buyerCode": "7218",
+   "parsedDocs": []
   },
   {
    "id": "E02221|E02221",
@@ -1768,7 +2131,8 @@
      "date": "2026-06-11"
     }
    ],
-   "buyerCode": "7296"
+   "buyerCode": "7296",
+   "parsedDocs": []
   },
   {
    "id": "E04425|E04425",
@@ -1789,7 +2153,8 @@
      "date": "2026-06-10"
     }
    ],
-   "buyerCode": "9433"
+   "buyerCode": "9433",
+   "parsedDocs": []
   }
  ],
  "prices": {
