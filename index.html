@@ -52,6 +52,9 @@
   .pair .price{font-size:14px}
   .pair .plinks a{margin-left:0;margin-right:4px}
   .arrow{display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--sub)}
+  .tobp{margin-top:8px;padding:8px 10px;border-radius:10px;background:#2a2210;border:1px solid #5a4415;font-size:13px;line-height:1.6}
+  .tobp b{font-size:16px;color:var(--act);margin-right:6px}
+  .tobp small{font-size:12px;margin-right:8px;white-space:nowrap}
   .empty{text-align:center;color:var(--sub);padding:40px 0}
   details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px}
   summary{cursor:pointer;font-size:14px}
@@ -131,7 +134,7 @@ function allDeals(){
   return [...remote,...man].map(d=>({...d,status:ovr[d.id]||d.status,overridden:!!ovr[d.id]}));
 }
 const keyDate=d=>d.reportDate||d.withdrawDate||d.filedDate||'';
-  const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'';
+const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'';
 function priceHtml(code){
   if(!code) return '<span class="na">非上場・コードなし</span>';
   const p=prices[code];
@@ -144,6 +147,18 @@ function priceHtml(code){
   }
   const dt=typeof p.date==='string'?` <small>${esc(p.date.slice(5).replace('-','/'))}</small>`:'';
   return `${p.price.toLocaleString('ja-JP',{maximumFractionDigits:1})}円${chg}${dt}`;
+}
+function tobHtml(d){
+  if(typeof d.tobPrice!=='number'||!(d.tobPrice>0)) return '';
+  const p=prices[validCode(d.targetCode)];
+  let gap='';
+  if(p&&typeof p.price==='number'&&p.price>0){
+    const diff=d.tobPrice-p.price, pct=diff/p.price*100;
+    const cls=diff>0?'up':diff<0?'dn':'';
+    gap=`<small class="${cls}">現在値との差 ${diff>0?'+':''}${diff.toLocaleString('ja-JP',{maximumFractionDigits:1})}円（${diff>0?'+':''}${pct.toFixed(2)}%）</small>`;
+  }
+  const end=d.tobEnd?`<small>期限 ${fmt(d.tobEnd)}</small>`:'';
+  return `<div class="tobp">TOB価格 <b>${d.tobPrice.toLocaleString('ja-JP',{maximumFractionDigits:1})}円</b>${gap}${end}</div>`;
 }
 function party(role,name,rawCode){
   const code=validCode(rawCode);
@@ -167,6 +182,7 @@ function render(){
     return `<div class="card">
       ${tags?`<div class="ttl" style="margin-bottom:6px">${tags}</div>`:''}
       ${parties}
+      ${tobHtml(d)}
       <div class="kv">届出 <span>${fmt(d.filedDate)}</span>${d.reportDate?` → 結果報告 <span>${fmt(d.reportDate)}</span>`:''}${d.withdrawDate?` → 撤回 <span>${fmt(d.withdrawDate)}</span>`:''}</div>
       <div class="acts">
         <select data-id="${esc(d.id)}" class="st">${Object.entries(STATUS).map(([k,v])=>`<option value="${k}"${k===d.status?' selected':''}>${v}</option>`).join('')}${d.overridden?'<option value="__reset">自動判定に戻す</option>':''}${d.manual?'<option value="__del">削除</option>':''}</select>
@@ -202,3 +218,5 @@ load();
 </script>
 </body>
 </html>
+  
+  
