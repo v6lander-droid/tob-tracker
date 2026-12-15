@@ -1,7 +1,172 @@
 {
- "updatedAt": "2026-12-12T03:26:32.009Z",
- "lastDate": "2026-12-11",
+ "updatedAt": "2026-12-15T07:43:47.280Z",
+ "lastDate": "2026-12-15",
  "deals": [
+  {
+   "id": "E00903|E00903",
+   "targetEdinet": "E00903",
+   "targetName": "ａｒｔｉｅｎｃｅ株式会社",
+   "targetCode": "4634",
+   "buyerEdinet": "E00903",
+   "buyerName": "ａｒｔｉｅｎｃｅ株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-16",
+   "reportDate": "2026-12-15",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100ZHYV",
+     "kind": "filing",
+     "date": "2026-11-16"
+    },
+    {
+     "docID": "S100ZO3U",
+     "kind": "report",
+     "date": "2026-12-15"
+    }
+   ],
+   "buyerCode": "4634",
+   "parsedDocs": [
+    "S100ZHYV"
+   ],
+   "tobPrice": 4383,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-11-16"
+  },
+  {
+   "id": "E05233|E05233",
+   "targetEdinet": "E05233",
+   "targetName": "株式会社ＣＥホールディングス",
+   "targetCode": "4320",
+   "buyerEdinet": "E05233",
+   "buyerName": "株式会社ＣＥホールディングス",
+   "selfTender": true,
+   "filedDate": "2026-11-16",
+   "reportDate": "2026-12-15",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100ZI4K",
+     "kind": "filing",
+     "date": "2026-11-16"
+    },
+    {
+     "docID": "S100ZO18",
+     "kind": "report",
+     "date": "2026-12-15"
+    }
+   ],
+   "buyerCode": "4320",
+   "parsedDocs": [
+    "S100ZI4K"
+   ],
+   "tobPrice": 1501,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-11-16"
+  },
+  {
+   "id": "E01765|E01765",
+   "targetEdinet": "E01765",
+   "targetName": "日本電気株式会社",
+   "targetCode": "6701",
+   "buyerEdinet": "E01765",
+   "buyerName": "日本電気株式会社",
+   "selfTender": true,
+   "filedDate": "2026-11-13",
+   "reportDate": "2026-12-15",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100ZHMY",
+     "kind": "filing",
+     "date": "2026-11-13"
+    },
+    {
+     "docID": "S100ZO3N",
+     "kind": "report",
+     "date": "2026-12-15"
+    }
+   ],
+   "buyerCode": "6701",
+   "parsedDocs": [
+    "S100ZHMY"
+   ],
+   "tobPrice": 3462,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-11-13"
+  },
+  {
+   "id": "E05269|E42307",
+   "targetEdinet": "E05269",
+   "targetName": "ブロードメディア株式会社",
+   "targetCode": "4347",
+   "buyerEdinet": "E42307",
+   "buyerName": "株式会社ＮＳＳＫ－ＥＰＳＩＬＯＮ１",
+   "selfTender": false,
+   "filedDate": "2026-10-30",
+   "reportDate": "2026-12-15",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100ZB0W",
+     "kind": "filing",
+     "date": "2026-10-30"
+    },
+    {
+     "docID": "S100ZO1O",
+     "kind": "report",
+     "date": "2026-12-15"
+    }
+   ],
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100ZB0W"
+   ],
+   "tobPrice": 2500,
+   "tobEnd": "2026-12-14",
+   "tobStart": "2026-10-30"
+  },
+  {
+   "id": "E34684|E42031",
+   "targetEdinet": "E34684",
+   "targetName": "サンケイリアルエステート投資法人",
+   "targetCode": "",
+   "buyerEdinet": "E42031",
+   "buyerName": "株式会社シティインデックスフィフス",
+   "selfTender": false,
+   "filedDate": "2026-09-28",
+   "reportDate": "2026-12-15",
+   "withdrawDate": null,
+   "status": "done",
+   "docs": [
+    {
+     "docID": "S100Z4GE",
+     "kind": "filing",
+     "date": "2026-09-28"
+    },
+    {
+     "docID": "S100ZKXL",
+     "kind": "amend",
+     "date": "2026-11-30"
+    },
+    {
+     "docID": "S100ZO1B",
+     "kind": "report",
+     "date": "2026-12-15"
+    }
+   ],
+   "buyerCode": "",
+   "parsedDocs": [
+    "S100Z4GE",
+    "S100ZKXL"
+   ],
+   "tobEnd": "2025-11-30",
+   "tobStart": "2026-09-28"
+  },
   {
    "id": "E04599|E00061",
    "targetEdinet": "E04599",
@@ -475,11 +640,17 @@
      "docID": "S100ZIYG",
      "kind": "filing",
      "date": "2026-11-19"
+    },
+    {
+     "docID": "S100ZNT3",
+     "kind": "amend",
+     "date": "2026-12-14"
     }
    ],
    "buyerCode": "",
    "parsedDocs": [
-    "S100ZIYG"
+    "S100ZIYG",
+    "S100ZNT3"
    ],
    "tobPrice": 1200,
    "tobEnd": "2027-01-06",
@@ -540,33 +711,6 @@
    "tobStart": "2026-11-18"
   },
   {
-   "id": "E00903|E00903",
-   "targetEdinet": "E00903",
-   "targetName": "ａｒｔｉｅｎｃｅ株式会社",
-   "targetCode": "4634",
-   "buyerEdinet": "E00903",
-   "buyerName": "ａｒｔｉｅｎｃｅ株式会社",
-   "selfTender": true,
-   "filedDate": "2026-11-16",
-   "reportDate": null,
-   "withdrawDate": null,
-   "status": "active",
-   "docs": [
-    {
-     "docID": "S100ZHYV",
-     "kind": "filing",
-     "date": "2026-11-16"
-    }
-   ],
-   "buyerCode": "4634",
-   "parsedDocs": [
-    "S100ZHYV"
-   ],
-   "tobPrice": 4383,
-   "tobEnd": "2026-12-14",
-   "tobStart": "2026-11-16"
-  },
-  {
    "id": "E32682|E00143",
    "targetEdinet": "E32682",
    "targetName": "株式会社岐阜造園",
@@ -594,33 +738,6 @@
    "tobStart": "2026-11-16"
   },
   {
-   "id": "E05233|E05233",
-   "targetEdinet": "E05233",
-   "targetName": "株式会社ＣＥホールディングス",
-   "targetCode": "4320",
-   "buyerEdinet": "E05233",
-   "buyerName": "株式会社ＣＥホールディングス",
-   "selfTender": true,
-   "filedDate": "2026-11-16",
-   "reportDate": null,
-   "withdrawDate": null,
-   "status": "active",
-   "docs": [
-    {
-     "docID": "S100ZI4K",
-     "kind": "filing",
-     "date": "2026-11-16"
-    }
-   ],
-   "buyerCode": "4320",
-   "parsedDocs": [
-    "S100ZI4K"
-   ],
-   "tobPrice": 1501,
-   "tobEnd": "2026-12-14",
-   "tobStart": "2026-11-16"
-  },
-  {
    "id": "E03275|E42389",
    "targetEdinet": "E03275",
    "targetName": "ワタミ株式会社",
@@ -637,13 +754,19 @@
      "docID": "S100ZI5J",
      "kind": "filing",
      "date": "2026-11-16"
+    },
+    {
+     "docID": "S100ZNU0",
+     "kind": "amend",
+     "date": "2026-12-14"
     }
    ],
    "buyerCode": "",
    "parsedDocs": [
-    "S100ZI5J"
+    "S100ZI5J",
+    "S100ZNU0"
    ],
-   "tobPrice": 1284,
+   "tobPrice": 858,
    "tobEnd": "2026-12-28",
    "tobStart": "2026-11-16"
   },
@@ -672,33 +795,6 @@
    ],
    "tobPrice": 564,
    "tobEnd": "2027-01-07",
-   "tobStart": "2026-11-13"
-  },
-  {
-   "id": "E01765|E01765",
-   "targetEdinet": "E01765",
-   "targetName": "日本電気株式会社",
-   "targetCode": "6701",
-   "buyerEdinet": "E01765",
-   "buyerName": "日本電気株式会社",
-   "selfTender": true,
-   "filedDate": "2026-11-13",
-   "reportDate": null,
-   "withdrawDate": null,
-   "status": "active",
-   "docs": [
-    {
-     "docID": "S100ZHMY",
-     "kind": "filing",
-     "date": "2026-11-13"
-    }
-   ],
-   "buyerCode": "6701",
-   "parsedDocs": [
-    "S100ZHMY"
-   ],
-   "tobPrice": 3462,
-   "tobEnd": "2026-12-14",
    "tobStart": "2026-11-13"
   },
   {
@@ -1057,33 +1153,6 @@
    "tobStart": "2026-11-02"
   },
   {
-   "id": "E05269|E42307",
-   "targetEdinet": "E05269",
-   "targetName": "ブロードメディア株式会社",
-   "targetCode": "4347",
-   "buyerEdinet": "E42307",
-   "buyerName": "株式会社ＮＳＳＫ－ＥＰＳＩＬＯＮ１",
-   "selfTender": false,
-   "filedDate": "2026-10-30",
-   "reportDate": null,
-   "withdrawDate": null,
-   "status": "active",
-   "docs": [
-    {
-     "docID": "S100ZB0W",
-     "kind": "filing",
-     "date": "2026-10-30"
-    }
-   ],
-   "buyerCode": "",
-   "parsedDocs": [
-    "S100ZB0W"
-   ],
-   "tobPrice": 2500,
-   "tobEnd": "2026-12-14",
-   "tobStart": "2026-10-30"
-  },
-  {
    "id": "E33242|E42161",
    "targetEdinet": "E33242",
    "targetName": "シェアリングテクノロジー株式会社",
@@ -1274,38 +1343,6 @@
    "tobPrice": 2970,
    "tobEnd": "2026-10-05",
    "tobStart": "2026-08-19"
-  },
-  {
-   "id": "E34684|E42031",
-   "targetEdinet": "E34684",
-   "targetName": "サンケイリアルエステート投資法人",
-   "targetCode": "",
-   "buyerEdinet": "E42031",
-   "buyerName": "株式会社シティインデックスフィフス",
-   "selfTender": false,
-   "filedDate": "2026-09-28",
-   "reportDate": null,
-   "withdrawDate": null,
-   "status": "active",
-   "docs": [
-    {
-     "docID": "S100Z4GE",
-     "kind": "filing",
-     "date": "2026-09-28"
-    },
-    {
-     "docID": "S100ZKXL",
-     "kind": "amend",
-     "date": "2026-11-30"
-    }
-   ],
-   "buyerCode": "",
-   "parsedDocs": [
-    "S100Z4GE",
-    "S100ZKXL"
-   ],
-   "tobEnd": "2025-11-30",
-   "tobStart": "2026-09-28"
   },
   {
    "id": "E27655|E42069",
@@ -2218,19 +2255,19 @@
  ],
  "prices": {
   "1382": {
-   "price": 1136,
-   "prev": 1137,
-   "date": "2026-12-11"
+   "price": 1134,
+   "prev": 1136,
+   "date": "2026-12-15"
   },
   "1438": {
    "price": 2761,
    "prev": 2761,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "1853": {
    "price": 562,
-   "prev": 562,
-   "date": "2026-12-11"
+   "prev": 563,
+   "date": "2026-12-15"
   },
   "1909": {
    "price": 3700,
@@ -2238,59 +2275,59 @@
    "date": "2026-09-11"
   },
   "1928": {
-   "price": 3240,
-   "prev": 3352,
-   "date": "2026-12-11"
+   "price": 3264,
+   "prev": 3308,
+   "date": "2026-12-15"
   },
   "1941": {
-   "price": 5350,
-   "prev": 5350,
-   "date": "2026-12-11"
+   "price": 5450,
+   "prev": 5450,
+   "date": "2026-12-15"
   },
   "1944": {
-   "price": 6256,
-   "prev": 6320,
-   "date": "2026-12-11"
+   "price": 6288,
+   "prev": 6355,
+   "date": "2026-12-15"
   },
   "2413": {
-   "price": 1761.5,
-   "prev": 1791.5,
-   "date": "2026-12-11"
+   "price": 1806.5,
+   "prev": 1771,
+   "date": "2026-12-15"
   },
   "2429": {
-   "price": 2958,
-   "prev": 3020,
-   "date": "2026-12-11"
+   "price": 3000,
+   "prev": 3010,
+   "date": "2026-12-15"
   },
   "2612": {
-   "price": 3235,
-   "prev": 3215,
-   "date": "2026-12-11"
+   "price": 3230,
+   "prev": 3235,
+   "date": "2026-12-15"
   },
   "2997": {
-   "price": 1326,
-   "prev": 1326,
-   "date": "2026-12-11"
+   "price": 1333,
+   "prev": 1327,
+   "date": "2026-12-15"
   },
   "3003": {
-   "price": 1949.5,
-   "prev": 1949.5,
-   "date": "2026-12-11"
+   "price": 1952,
+   "prev": 1976.5,
+   "date": "2026-12-15"
   },
   "3276": {
    "price": 2249,
-   "prev": 2249,
-   "date": "2026-12-11"
+   "prev": 2248,
+   "date": "2026-12-15"
   },
   "3297": {
-   "price": 1976,
-   "prev": 1976,
-   "date": "2026-12-11"
+   "price": 1977,
+   "prev": 1977,
+   "date": "2026-12-15"
   },
   "3360": {
-   "price": 2425.5,
-   "prev": 2429,
-   "date": "2026-12-11"
+   "price": 2478,
+   "prev": 2477,
+   "date": "2026-12-15"
   },
   "3544": {
    "price": 1249,
@@ -2300,7 +2337,7 @@
   "3628": {
    "price": 1863,
    "prev": 1863,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "3676": {
    "price": 1052,
@@ -2309,208 +2346,208 @@
   },
   "3920": {
    "price": 1487,
-   "prev": 1488,
-   "date": "2026-12-11"
+   "prev": 1487,
+   "date": "2026-12-15"
   },
   "3932": {
-   "price": 1575,
-   "prev": 1609,
-   "date": "2026-12-11"
+   "price": 1585,
+   "prev": 1621,
+   "date": "2026-12-15"
   },
   "3989": {
-   "price": 1534,
+   "price": 1533,
    "prev": 1534,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "4063": {
-   "price": 5466,
-   "prev": 5720,
-   "date": "2026-12-11"
+   "price": 5383,
+   "prev": 5456,
+   "date": "2026-12-15"
   },
   "4320": {
    "price": 1635,
    "prev": 1635,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "4347": {
-   "price": 2472,
-   "prev": 2496,
-   "date": "2026-12-11"
+   "price": 2476,
+   "prev": 2467,
+   "date": "2026-12-15"
   },
   "4413": {
-   "price": 2942,
+   "price": 2943,
    "prev": 2942,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "4417": {
-   "price": 8500,
-   "prev": 8490,
-   "date": "2026-12-11"
+   "price": 8470,
+   "prev": 8380,
+   "date": "2026-12-15"
   },
   "4420": {
-   "price": 809,
-   "prev": 812,
-   "date": "2026-12-11"
+   "price": 810,
+   "prev": 810,
+   "date": "2026-12-15"
   },
   "4477": {
-   "price": 269,
-   "prev": 277,
-   "date": "2026-12-11"
+   "price": 272,
+   "prev": 269,
+   "date": "2026-12-15"
   },
   "4634": {
-   "price": 5040,
-   "prev": 5150,
-   "date": "2026-12-11"
+   "price": 5230,
+   "prev": 5180,
+   "date": "2026-12-15"
   },
   "4712": {
-   "price": 1079,
+   "price": 1087,
    "prev": 1081,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "4714": {
    "price": 291,
    "prev": 291,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "4722": {
-   "price": 2433,
+   "price": 2434,
    "prev": 2434,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "4812": {
-   "price": 2844,
-   "prev": 2844,
-   "date": "2026-12-11"
+   "price": 2845,
+   "prev": 2845,
+   "date": "2026-12-15"
   },
   "4933": {
-   "price": 2242,
+   "price": 2245,
    "prev": 2243,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "5016": {
-   "price": 1831,
-   "prev": 2012.5,
-   "date": "2026-12-11"
+   "price": 1782,
+   "prev": 1805,
+   "date": "2026-12-15"
   },
   "5029": {
-   "price": 2017,
-   "prev": 2017,
-   "date": "2026-12-10"
+   "price": 2002,
+   "prev": 2002,
+   "date": "2026-12-15"
   },
   "5449": {
-   "price": 2285,
-   "prev": 2306,
-   "date": "2026-12-11"
+   "price": 2305,
+   "prev": 2302,
+   "date": "2026-12-15"
   },
   "5471": {
-   "price": 1800,
-   "prev": 1870,
-   "date": "2026-12-11"
+   "price": 1834.5,
+   "prev": 1833,
+   "date": "2026-12-15"
   },
   "5644": {
-   "price": 7150,
-   "prev": 7180,
-   "date": "2026-12-11"
+   "price": 7170,
+   "prev": 7150,
+   "date": "2026-12-15"
   },
   "6062": {
    "price": 1967,
    "prev": 1968,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "6391": {
    "price": 7940,
-   "prev": 7940,
-   "date": "2026-12-11"
+   "prev": 7930,
+   "date": "2026-12-15"
   },
   "6473": {
-   "price": 2075.5,
-   "prev": 2094,
-   "date": "2026-12-11"
+   "price": 2136,
+   "prev": 2134.5,
+   "date": "2026-12-15"
   },
   "6676": {
-   "price": 3345,
-   "prev": 3400,
-   "date": "2026-12-11"
+   "price": 3535,
+   "prev": 3425,
+   "date": "2026-12-15"
   },
   "6701": {
-   "price": 5367,
-   "prev": 5554,
-   "date": "2026-12-11"
+   "price": 5340,
+   "prev": 5246,
+   "date": "2026-12-15"
   },
   "6890": {
-   "price": 6422,
-   "prev": 6796,
-   "date": "2026-12-11"
+   "price": 6507,
+   "prev": 6561,
+   "date": "2026-12-15"
   },
   "6977": {
    "price": 1878,
    "prev": 1878,
-   "date": "2026-12-10"
+   "date": "2026-12-15"
   },
   "6989": {
    "price": 4170,
    "prev": 4170,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "6993": {
-   "price": 60,
-   "prev": 60,
-   "date": "2026-12-11"
+   "price": 59,
+   "prev": 57,
+   "date": "2026-12-15"
   },
   "7133": {
-   "price": 2077,
+   "price": 2081,
    "prev": 2081,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "7134": {
-   "price": 1409,
-   "prev": 1421,
-   "date": "2026-12-11"
+   "price": 1401,
+   "prev": 1409,
+   "date": "2026-12-15"
   },
   "7203": {
-   "price": 3365,
-   "prev": 3373,
-   "date": "2026-12-11"
+   "price": 3429,
+   "prev": 3450,
+   "date": "2026-12-15"
   },
   "7218": {
-   "price": 1135,
+   "price": 1119,
    "prev": 1130,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "7280": {
-   "price": 1106,
-   "prev": 1127,
-   "date": "2026-12-11"
+   "price": 1133,
+   "prev": 1128,
+   "date": "2026-12-15"
   },
   "7296": {
-   "price": 4340,
-   "prev": 4395,
-   "date": "2026-12-11"
+   "price": 4405,
+   "prev": 4400,
+   "date": "2026-12-15"
   },
   "7459": {
-   "price": 3242,
-   "prev": 3294,
-   "date": "2026-12-11"
+   "price": 3325,
+   "prev": 3296,
+   "date": "2026-12-15"
   },
   "7462": {
-   "price": 374,
-   "prev": 373,
-   "date": "2026-12-11"
+   "price": 379,
+   "prev": 379,
+   "date": "2026-12-15"
   },
   "7475": {
    "price": 3735,
    "prev": 3735,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "7476": {
-   "price": 2485,
-   "prev": 2498,
-   "date": "2026-12-11"
+   "price": 2523,
+   "prev": 2533,
+   "date": "2026-12-15"
   },
   "7522": {
    "price": 1282,
    "prev": 1282,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "7523": {
    "price": 1884,
@@ -2520,57 +2557,57 @@
   "7743": {
    "price": 787,
    "prev": 787,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "8001": {
-   "price": 2244.5,
-   "prev": 2312,
-   "date": "2026-12-11"
+   "price": 2245,
+   "prev": 2256,
+   "date": "2026-12-15"
   },
   "8089": {
-   "price": 1813,
-   "prev": 1811,
-   "date": "2026-12-11"
+   "price": 1842,
+   "prev": 1828,
+   "date": "2026-12-15"
   },
   "8154": {
-   "price": 5070,
-   "prev": 5210,
-   "date": "2026-12-11"
+   "price": 5220,
+   "prev": 5150,
+   "date": "2026-12-15"
   },
   "8194": {
-   "price": 2755,
-   "prev": 2750,
-   "date": "2026-12-11"
+   "price": 2791,
+   "prev": 2778,
+   "date": "2026-12-15"
   },
   "8836": {
    "price": 23,
-   "prev": 23,
-   "date": "2026-12-11"
+   "prev": 24,
+   "date": "2026-12-15"
   },
   "8848": {
-   "price": 990,
+   "price": 989,
    "prev": 990,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "8914": {
-   "price": 796,
-   "prev": 800,
-   "date": "2026-12-11"
+   "price": 812,
+   "prev": 802,
+   "date": "2026-12-15"
   },
   "8919": {
-   "price": 2771,
-   "prev": 2887,
-   "date": "2026-12-11"
+   "price": 2741,
+   "prev": 2764,
+   "date": "2026-12-15"
   },
   "9101": {
-   "price": 6629,
-   "prev": 6862,
-   "date": "2026-12-11"
+   "price": 6598,
+   "prev": 6730,
+   "date": "2026-12-15"
   },
   "9110": {
-   "price": 10580,
-   "prev": 10590,
-   "date": "2026-12-11"
+   "price": 10570,
+   "prev": 10580,
+   "date": "2026-12-15"
   },
   "9246": {
    "price": 2185,
@@ -2578,29 +2615,29 @@
    "date": "2026-12-10"
   },
   "9433": {
-   "price": 2861.5,
-   "prev": 2825,
-   "date": "2026-12-11"
+   "price": 2857,
+   "prev": 2850,
+   "date": "2026-12-15"
   },
   "9475": {
-   "price": 750,
+   "price": 751,
    "prev": 751,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   "9632": {
-   "price": 6950,
-   "prev": 5950,
-   "date": "2026-12-11"
+   "price": 7800,
+   "prev": 7790,
+   "date": "2026-12-15"
   },
   "9890": {
-   "price": 1443,
-   "prev": 1467,
-   "date": "2026-12-11"
+   "price": 1378,
+   "prev": 1407,
+   "date": "2026-12-15"
   },
   "547A": {
-   "price": 377,
+   "price": 390,
    "prev": 383,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   }
  }
 }
