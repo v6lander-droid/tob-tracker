@@ -302,7 +302,8 @@ async function fetchDay(date) {
   // 買収する側・される側の両方の株価を取得（失敗時は前回値を残す）
   const prices = { ...(store.prices || {}) };
   const codes = new Set();
-  for (const d of deals) for (const c of [d.targetCode, d.buyerCode]) if (c && CODE_RE.test(c)) codes.add(  try { // TDnet速報に出た銘柄の株価も取る
+    for (const d of deals) for (const c of [d.targetCode, d.buyerCode]) if (c && CODE_RE.test(c)) codes.add(c);
+  try { // TDnet速報に出た銘柄の株価も取る
     const td = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'tdnet.json'), 'utf8'));
     for (const x of td.items || []) if (x.code && CODE_RE.test(x.code)) codes.add(x.code);
   } catch (e) { /* tdnet.json なし */ }
