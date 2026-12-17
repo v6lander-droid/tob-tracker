@@ -131,6 +131,7 @@ async function notify(newItems) {
   }
 
   // 古いものを整理
+    for (const x of store.items) x.kind = kindOf(x.title) || x.kind; // 分類ルール変更を既存分にも反映
   const cutoff = jstDate(-KEEP_DAYS);
   store.items = store.items.filter((x) => x.date >= cutoff).sort((a, b) => (b.date + b.time).localeCompare(a.date + a.time));
   for (const k of Object.keys(store.done)) if (k < cutoff) delete store.done[k];
