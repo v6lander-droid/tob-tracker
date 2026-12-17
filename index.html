@@ -55,6 +55,16 @@
   .tobp{margin-top:8px;padding:8px 10px;border-radius:10px;background:#2a2210;border:1px solid #5a4415;font-size:13px;line-height:1.6}
   .tobp b{font-size:16px;color:var(--act);margin-right:6px}
   .tobp small{font-size:12px;margin-right:8px;white-space:nowrap}
+  .flash{background:#1d1420;border:1px solid #5b2a4a;border-radius:12px;padding:10px 12px;margin-bottom:12px}
+  .flash summary{font-weight:700;font-size:14px}
+  .fi{border-top:1px solid var(--line);padding:8px 0;font-size:13px}
+  .fi:first-of-type{border-top:none}
+  .fi .fh{display:flex;gap:6px;align-items:center;flex-wrap:wrap;color:var(--sub);font-size:12px}
+  .fi .fk{font-size:11px;padding:1px 6px;border-radius:6px;background:#5b2a4a;color:#ffd0ea}
+  .fi .fk.new{background:#f31260;color:#fff}
+  .fi .fn{font-weight:700;color:var(--txt)}
+  .fi a.ft{color:var(--txt);text-decoration:underline;text-decoration-color:var(--line);display:block;margin-top:2px;line-height:1.5}
+  .fi .fp{margin-top:2px}
   .empty{text-align:center;color:var(--sub);padding:40px 0}
   details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px}
   summary{cursor:pointer;font-size:14px}
@@ -99,6 +109,7 @@
       <button class="btn" id="m-add">追加</button>
     </div>
   </details>
+  <div id="flash"></div>
   <div id="list"></div>
 </main>
 
@@ -106,7 +117,7 @@
 const LS_MANUAL='tob_manual', LS_OVR='tob_override', LS_UI='tob_ui';
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const STATUS={active:'実施未',done:'実施済み',withdrawn:'撤回'};
-let remote=[], prices={}, ui=ls.get(LS_UI,{tab:'active',self:false,sort:'new'});
+let remote=[], prices={}, tdnet=[], ui=ls.get(LS_UI,{tab:'active',self:false,sort:'new'});
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=d=>d?esc(String(d).replace(/^(\d{4})-(\d\d)-(\d\d)$/,'$1/$2/$3')):'—';
@@ -125,6 +136,10 @@ async function load(){
     remote=[];prices={};
     $('meta').innerHTML='自動取得データなし（手動追加のみ表示）<div class="err">data/tob.json を読めませんでした: '+esc(e.message)+'</div>';
   }
+  try{
+    const r=await fetch('data/tdnet.json?t='+Date.now(),{cache:'no-store'});
+    tdnet=r.ok?((await r.json()).items||[]):[];
+  }catch(e){tdnet=[]}
   render();
 }
 
@@ -134,7 +149,7 @@ function allDeals(){
   return [...remote,...man].map(d=>({...d,status:ovr[d.id]||d.status,overridden:!!ovr[d.id]}));
 }
 const keyDate=d=>d.reportDate||d.withdrawDate||d.filedDate||'';
-const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'';
+  const validCode=c=>c&&/^\d{3}[0-9A-Z]$/.test(c)?c:'';
 function priceHtml(code){
   if(!code) return '<span class="na">非上場・コードなし</span>';
   const p=prices[code];
@@ -167,7 +182,24 @@ function party(role,name,rawCode){
     <div class="pname">${esc(name||'（名称不明）')} ${code?`<span class="code">${code}</span>`:''}</div>
     <div class="prow"><span class="price">${priceHtml(code)}</span>${links}</div></div>`;
 }
+const PDF_RE=/^https:\/\/www\.release\.tdnet\.info\/inbs\/[0-9A-Za-z_]+\.pdf$/;
+function renderFlash(){
+  const box=$('flash');
+  const now=new Date(Date.now()+9*3600*1000), today=now.toISOString().slice(0,10);
+  const from=new Date(now.getTime()-14*86400000).toISOString().slice(0,10);
+  const list=tdnet.filter(x=>x&&typeof x.date==='string'&&x.date>=from&&(ui.self||!x.self)).slice(0,40);
+  if(ui.tab!=='active'||!list.length){box.innerHTML='';return}
+  const nNew=list.filter(x=>x.date===today).length;
+  box.innerHTML=`<details class="flash"${ui.flash===false?'':' open'}><summary>⚡ TDnet速報（直近2週間 ${list.length}件${nNew?`・本日${nNew}件`:''}）</summary>${list.map(x=>{
+    const code=validCode(x.code);
+    const pdf=PDF_RE.test(x.pdf||'')?x.pdf:'';
+    const t=esc(x.title);
+    return `<div class="fi"><div class="fh"><span class="fk${x.date===today?' new':''}">${esc(x.kind)}</span>${esc(String(x.date).slice(5).replace('-','/'))} ${esc(x.time)} <span class="fn">${esc(x.name)}</span>${code?`<span class="code">${code}</span>`:''}</div>${pdf?`<a class="ft" href="${pdf}" target="_blank" rel="noopener">${t}</a>`:`<div class="ft">${t}</div>`}${code?`<div class="fp price">${priceHtml(code)}</div>`:''}</div>`;
+  }).join('')}</details>`;
+  box.querySelector('details').ontoggle=e=>{ui.flash=e.target.open;ls.set(LS_UI,ui)};
+}
 function render(){
+  renderFlash();
   const q=$('q').value.trim().toLowerCase();
   const deals=allDeals().filter(d=>ui.self||!d.selfTender).filter(d=>!q||[d.targetName,d.targetCode,d.buyerName,d.buyerCode].join(' ').toLowerCase().includes(q));
   for(const s of Object.keys(STATUS)) $('c-'+s).textContent=deals.filter(d=>d.status===s).length;
@@ -218,5 +250,3 @@ load();
 </script>
 </body>
 </html>
-  
-  
