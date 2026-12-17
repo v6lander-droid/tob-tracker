@@ -2,7 +2,8 @@ name: TOBデータ取得
 
 on:
   schedule:
-    - cron: '17 10 * * 1-5'   # 平日 19:17 JST
+    - cron: '7,37 23 * * 0-4'    # 平日 8:07〜8:37 JST
+    - cron: '7,37 0-11 * * 1-5'  # 平日 9:07〜20:37 JST（30分ごと）
   workflow_dispatch:
     inputs:
       initial_days:
@@ -11,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: fetch-tob
@@ -21,11 +23,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '22'
+
+      - name: TDnet速報を取得（新着があれば通知）
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/fetch-tdnet.js
 
       - name: EDINETコード一覧を取得（名前・証券コード補完用）
         continue-on-error: true
@@ -46,5 +54,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/tob.json
-          git diff --cached --quiet || git commit -m "TOBデータ更新 $(date +%F)"
+          if [ -f data/tdnet.json ]; then git add data/tdnet.json; fi
+          git diff --cached --quiet || git commit -m "TOBデータ更新 $(date +%F-%H%M)"
           git push
