@@ -73,6 +73,7 @@ async function fetchDay(date) {
   }
   return all;
 }
+
 // ---- TOB 関連の判定 ----
 function kindOf(t) {
   if (!/公開買付/.test(t)) return null;
@@ -84,7 +85,6 @@ function kindOf(t) {
   if (/開始|実施/.test(t)) return '開始';
   return 'その他';
 }
-
 // ---- 通知（GitHub Issue） ----
 async function notify(newItems) {
   const token = process.env.GITHUB_TOKEN;
