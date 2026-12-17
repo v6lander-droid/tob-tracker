@@ -78,6 +78,7 @@ async function fetchDay(date) {
 function kindOf(t) {
   if (!/公開買付/.test(t)) return null;
   if (/撤回/.test(t)) return '撤回';
+  if (/^[（(]訂正[）)]|訂正届出書|訂正に関する/.test(t)) return '訂正';
   if (/結果/.test(t)) return '結果';
   if (/変更|引上げ|引き上げ|延長/.test(t)) return '条件変更';
   if (/意見表明|賛同|応募推奨/.test(t)) return '意見表明';
