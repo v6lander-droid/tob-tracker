@@ -2,8 +2,7 @@ name: TOBデータ取得
 
 on:
   schedule:
-    - cron: '7,37 23 * * 0-4'    # 平日 8:07〜8:37 JST
-    - cron: '7,37 0-11 * * 1-5'  # 平日 9:07〜20:37 JST（30分ごと）
+    - cron: '17 11 * * 1-5'   # 予備：平日 20:17 JST（通常はCloudflare Workerが起動）
   workflow_dispatch:
     inputs:
       initial_days:
@@ -29,10 +28,8 @@ jobs:
         with:
           node-version: '22'
 
-      - name: TDnet速報を取得（新着があれば通知）
+      - name: TDnet速報を取得（通知はCloudflare Workerのntfyが担当）
         continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/fetch-tdnet.js
 
       - name: EDINETコード一覧を取得（名前・証券コード補完用）
