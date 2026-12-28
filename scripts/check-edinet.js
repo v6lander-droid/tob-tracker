@@ -1,8 +1,11 @@
 // EDINETの大量保有報告書・変更報告書を読み、保有目的にTOB関連の語があれば Discord に通知する
-// Cloudflare Worker が新しい書類を見つけると、このスクリプト（edinet-check.yml）を起動する
-// 入力 DOCS: Workerからは JSON 配列 [{docID, filerName, docDescription, submitDateTime}]
-//            手動テストでは「S100ZPQ5」や「S100AAAA,S100BBBB」のように docID を並べるだけでもよい
+// Cloudflare Worker が平日5分ごとに edinet-check.yml を起動する
+//  ・DOCS が空 → 当日の提出書類一覧から、前回以降に出た大量保有報告書をすべて確認（通常はこちら）
+//  ・DOCS に「S100ZPQ5」や「S100AAAA,S100BBBB」→ その書類だけ確認（手動テスト用）
 // 環境変数: EDINET_API_KEY, DISCORD_WEBHOOK, DRY_RUN=1 なら通知せずに結果を表示するだけ
+//           STATE_FILE … 前回どこまで確認したかの記録（Actionsのキャッシュで次回に引き継ぐ）
+const fs = require('fs');
+const path = require('path');
 const zlib = require('zlib');
 
 const KEY = process.env.EDINET_API_KEY;
@@ -10,6 +13,24 @@ const HOOK = process.env.DISCORD_WEBHOOK;
 const DRY = process.env.DRY_RUN === '1';
 const KW = /公開買付|経営権|非公開化|完全子会社/;
 const VIEW = 'https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?';
+const STATE_FILE = process.env.STATE_FILE || '.edinet-state/seen.json';
+const MAX_PER_RUN = 60;
+
+function jstDate() { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); }
+function loadState() { try { return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')); } catch (e) { return {}; } }
+function saveState(st) { fs.mkdirSync(path.dirname(STATE_FILE), { recursive: true }); fs.writeFileSync(STATE_FILE, JSON.stringify(st)); }
+
+// 当日の提出書類一覧から、前回以降の大量保有報告書・変更報告書（docTypeCode 350）を取り出す
+async function newDocs(st) {
+  const date = jstDate();
+  const res = await fetch(`https://api.edinet-fsa.go.jp/api/v2/documents.json?date=${date}&type=2&Subscription-Key=${KEY}`, { signal: AbortSignal.timeout(60000) });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok || !Array.isArray(j.results)) throw new Error(`EDINET一覧 HTTP ${res.status} ${JSON.stringify(j.metadata || {}).slice(0, 120)}`);
+  const cursor = st.date === date ? st.seq || 0 : 0;
+  const fresh = j.results.filter((d) => d.docTypeCode === '350' && d.seqNumber > cursor).sort((a, b) => a.seqNumber - b.seqNumber).slice(0, MAX_PER_RUN);
+  console.log(`${date} の大量保有報告書 ${j.results.filter((d) => d.docTypeCode === '350').length}件（新着 ${fresh.length}件）`);
+  return { date, fresh, docs: fresh.filter((d) => d.xbrlFlag === '1' && (d.withdrawalStatus || '0') === '0') };
+}
 
 function parseInput(s) {
   s = (s || '').trim();
@@ -70,7 +91,7 @@ function judge(text) {
   }
   const name = (text.match(/発行者の名称\s*(\S+)/) || [])[1] || '';
   const code = (text.match(/証券コード\s*([0-9A-Z]{4})/) || [])[1] || '';
-  const filer = (text.match(/氏名又は名称\s*(\S+)/) || [])[1] || '';
+  const filer = (text.match(/氏名又は名称】?\s*([^\s】]+)/) || [])[1] || '';
   let purpose = '';
   if (hit) {
     const k = hit.search(KW);
@@ -100,9 +121,11 @@ async function notify(d, r) {
 
 (async () => {
   if (!KEY) throw new Error('EDINET_API_KEY が未設定です');
-  const docs = parseInput(process.env.DOCS);
-  console.log(`対象 ${docs.length}件`);
-  let failed = 0;
+  const manual = parseInput(process.env.DOCS);
+  let docs = manual, st = null, scan = null;
+  if (!manual.length) { st = loadState(); scan = await newDocs(st); docs = scan.docs; }
+  console.log(`確認する書類 ${docs.length}件`);
+  let failed = 0, last = null;
   for (const d of docs) {
     const buf = await download(d.docID);
     if (!buf) { failed++; continue; }
@@ -113,5 +136,7 @@ async function notify(d, r) {
       await notify(d, r);
     }
   }
+  // 一覧から確認した分は、次回は飛ばす（取得に失敗した書類があっても先へ進む。失敗はログに残す）
+  if (scan && scan.fresh.length && !DRY) { last = scan.fresh[scan.fresh.length - 1].seqNumber; saveState({ date: scan.date, seq: last }); }
   if (failed) { console.log(`取得できなかった書類 ${failed}件`); process.exitCode = 1; }
 })().catch((e) => { console.error(e.message); process.exit(1); });
