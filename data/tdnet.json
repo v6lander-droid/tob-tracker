@@ -12,6 +12,17 @@
  },
  "items": [
   {
+   "id": "140120261228504368.pdf",
+   "date": "2026-12-28",
+   "time": "10:40",
+   "code": "2871",
+   "name": "ニチレイ",
+   "title": "Oasis Management Company Ltd.による当社株式に対する公開買付け検討に関するお知らせ",
+   "pdf": "https://www.release.tdnet.info/inbs/140120261228504368.pdf",
+   "kind": "その他",
+   "self": false
+  },
+  {
    "id": "140120261223501216.pdf",
    "date": "2026-12-25",
    "time": "16:30",
@@ -408,5 +419,5 @@
    "self": false
   }
  ],
- "updatedAt": "2026-12-28T01:30:54.640Z"
+ "updatedAt": "2026-12-28T01:41:03.446Z"
 }
