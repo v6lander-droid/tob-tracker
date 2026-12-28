@@ -70,7 +70,7 @@ function decode(buf) {
   }
   return new TextDecoder('utf-8').decode(buf);
 }
-const strip = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/\s+/g, ' ').trim();
+const strip = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16))).replace(/\s+/g, ' ').trim();
 const cell = (row, cls) => (row.match(new RegExp(`<td[^>]*class="[^"]*\\b${cls}\\b[^"]*"[^>]*>([\\s\\S]*?)</td>`, 'i')) || [])[1] || '';
 function rowInfo(text, id) {
   const fallback = { time: '', code: '', name: '', title: '' };
@@ -144,7 +144,7 @@ function edinetList(text) {
   return out;
 }
 // zipの中の PublicDoc/*.htm だけを取り出して文字列にする
-async function unzipHtml(u8) {
+async function unzipHtml(u8, names = []) {
   const dv = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
   let eocd = -1;
   for (let i = u8.length - 22; i >= Math.max(0, u8.length - 65557); i--) if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
@@ -158,7 +158,8 @@ async function unzipHtml(u8) {
     const off = dv.getUint32(p + 42, true);
     const name = new TextDecoder().decode(u8.subarray(p + 46, p + 46 + nl));
     p += 46 + nl + xl + cl;
-    if (!/PublicDoc\/[^/]+\.htm$/i.test(name)) continue;
+    names.push(name);
+    if (!/PublicDoc\/[^/]+\.x?html?$/i.test(name)) continue;
     const start = off + 30 + dv.getUint16(off + 26, true) + dv.getUint16(off + 28, true);
     const data = u8.subarray(start, start + size);
     let raw;
@@ -169,20 +170,32 @@ async function unzipHtml(u8) {
   }
   return texts.join('\n');
 }
-// 本文を読み、保有目的にTOB関連の語があれば {name, code, purpose} を返す
-async function edinetDoc(env, docID) {
-    const res = await fetch(`${EDINET_API}documents/${docID}?type=1&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
+// 本文を読み、保有目的にTOB関連の語があれば {name, code, purpose} を返す（debug=true なら調査用の情報を返す）
+async function edinetDoc(env, docID, debug = false) {
+  const res = await fetch(`${EDINET_API}documents/${docID}?type=1&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
   if (res.status >= 500) throw new Error(`EDINET本文 HTTP ${res.status}`);
   const u8 = new Uint8Array(await res.arrayBuffer());
-  if (!res.ok || u8[0] !== 0x50 || u8[1] !== 0x4b) return null; // zipでない＝本文なし
-  const text = strip(await unzipHtml(u8));
-  const re = /保有目的】?\s*([\s\S]{1,600}?)\s*(?:【|（[３3]）|\([３3]\)|重要提案行為)/g;
-  let m, hit = '';
-  while ((m = re.exec(text))) if (E_KW.test(m[1])) { hit = m[1].trim(); break; }
-  if (!hit) return null;
+  const isZip = u8[0] === 0x50 && u8[1] === 0x4b;
+  if (!res.ok || !isZip) return debug ? { status: res.status, isZip, head: new TextDecoder().decode(u8.slice(0, 200)) } : null;
+  const files = [];
+  const text = strip(await unzipHtml(u8, files));
+  // 「保有目的」の後ろから、次の見出しまでを切り出す（長文でも途中で切れないように）
+  let hit = '', first = '';
+  for (let i = text.indexOf('保有目的'); i >= 0; i = text.indexOf('保有目的', i + 4)) {
+    let seg = text.slice(i + 4, i + 4000).replace(/^[】\s]+/, '');
+    const end = seg.search(/【|（[３3]）|\([３3]\)|重要提案行為/);
+    if (end >= 0) seg = seg.slice(0, end);
+    seg = seg.trim();
+    if (!first && seg) first = seg;
+    if (E_KW.test(seg)) { hit = seg; break; }
+  }
   const name = (text.match(/発行者の名称\s*(\S+)/) || [])[1] || '';
   const code = (text.match(/証券コード\s*([0-9A-Z]{4})/) || [])[1] || '';
-  return { name, code, purpose: hit.slice(0, 300) };
+  if (debug) return { files, textLength: text.length, name, code, 保有目的の数: (text.match(/保有目的/g) || []).length, 最初の保有目的: first.slice(0, 300), 判定: hit ? '通知対象' : '対象外' };
+  if (!hit) return null;
+  const k = hit.search(E_KW);
+  const purpose = (k > 100 ? '…' : '') + hit.slice(Math.max(0, k - 100), k + 200) + (hit.length > k + 200 ? '…' : '');
+  return { name, code, purpose };
 }
 async function pushEdinet(env, d, info) {
   await discord(env, {
@@ -196,7 +209,8 @@ async function pushEdinet(env, d, info) {
   });
 }
 async function checkEdinet(env, t, out, dryRun) {
-  if (!env.EDINET_API_KEY) { out.edinet = 'EDINET_API_KEY 未設定';   const res = await fetch(`${EDINET_API}documents.json?date=${t.date}&type=2&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
+  if (!env.EDINET_API_KEY) { out.edinet = 'EDINET_API_KEY 未設定'; return; }
+  const res = await fetch(`${EDINET_API}documents.json?date=${t.date}&type=2&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
   const text = await res.text();
   if (!res.ok || !text.includes('"results"')) throw new Error(`EDINET一覧 HTTP ${res.status} ${text.slice(0, 80)}`);
   const key = 'eseq:' + t.date;
@@ -286,7 +300,7 @@ export default {
         return json({ note: 'テスト通知を送りました' });
       }
       const edoc = new URL(request.url).searchParams.get('edoc');
-      if (edoc && /^S[0-9A-Z]{7}$/.test(edoc)) return json({ docID: edoc, 判定: (await edinetDoc(env, edoc)) || '該当なし' });
+      if (edoc && /^S[0-9A-Z]{7}$/.test(edoc)) return json({ docID: edoc, 判定: (await edinetDoc(env, edoc, new URL(request.url).searchParams.get('debug') === '1')) || '該当なし' });
       return json(await check(env, { dryRun: true }));
     } catch (e) {
       return json({ error: e.message }, 500);
