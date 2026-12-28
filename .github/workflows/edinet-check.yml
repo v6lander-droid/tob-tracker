@@ -1,0 +1,33 @@
+name: EDINET大量保有チェック
+
+on:
+  workflow_dispatch:
+    inputs:
+      docs:
+        description: '書類ID（例: S100ZPQ5）。Workerからは自動で渡されます'
+        required: true
+      dry_run:
+        description: '1 にすると通知せずに判定だけ表示'
+        default: '0'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: 保有目的を確認してDiscordに通知
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DOCS: ${{ github.event.inputs.docs }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: node scripts/check-edinet.js
