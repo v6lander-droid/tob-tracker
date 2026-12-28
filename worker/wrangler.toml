@@ -1,0 +1,10 @@
+name = "tob-watcher"
+main = "tob-watcher.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "STATE"
+id = "ba1da4714c344ee9815aad9ddc73f15a"
+
+[triggers]
+crons = ["* * * * *"]
