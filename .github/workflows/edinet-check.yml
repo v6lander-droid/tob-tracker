@@ -4,14 +4,19 @@ on:
   workflow_dispatch:
     inputs:
       docs:
-        description: '書類ID（例: S100ZPQ5）。Workerからは自動で渡されます'
-        required: true
+        description: '手動テスト用の書類ID（例: S100ZPQ5）。空なら当日の新着をすべて確認'
+        required: false
+        default: ''
       dry_run:
         description: '1 にすると通知せずに判定だけ表示'
         default: '0'
 
 permissions:
   contents: read
+
+concurrency:
+  group: edinet-check
+  cancel-in-progress: false
 
 jobs:
   check:
@@ -24,6 +29,13 @@ jobs:
         with:
           node-version: '22'
 
+      - name: 前回の確認位置を読み込む
+        uses: actions/cache/restore@v4
+        with:
+          path: .edinet-state
+          key: edinet-seen-${{ github.run_id }}
+          restore-keys: edinet-seen-
+
       - name: 保有目的を確認してDiscordに通知
         env:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
@@ -31,3 +43,10 @@ jobs:
           DOCS: ${{ github.event.inputs.docs }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: node scripts/check-edinet.js
+
+      - name: 確認位置を保存する
+        if: always() && hashFiles('.edinet-state/seen.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .edinet-state
+          key: edinet-seen-${{ github.run_id }}
