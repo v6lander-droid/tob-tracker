@@ -1,13 +1,13 @@
 // TOB速報ウォッチャー（Cloudflare Worker）
 // 1分ごとに
 //  ・東証TDnetの当日一覧1ページ目 → 新しいTOB関連開示を Discord に通知し、アプリ更新を起動
-//  ・EDINETの当日提出書類 → 新しい大量保有報告書・変更報告書を見つけたら GitHub Actions「EDINET大量保有チェック」を起動
-//    （本文の確認とDiscord通知は Actions 側。EDINETがCloudflareからの書類取得を拒否するため）
+// 5分ごとに
+//  ・GitHub Actions「EDINET大量保有チェック」を起動（EDINETの一覧・本文の確認とDiscord通知は Actions 側。
+//    EDINETがCloudflareからのアクセスを拒否するため、Workerからは EDINET に接続しない）
 // 平日8〜20時台は30分ごとにもActionsを起動し、株価・EDINETを確実に更新する。
 // 必要な設定:
 //   シークレット GH_TOKEN   … tob-tracker の Actions:Read and write / Contents:Read-only
 //   シークレット DISCORD_WEBHOOK … 通知先チャンネルのウェブフックURL
-//   シークレット EDINET_API_KEY  … EDINET API のキー
 //   KVバインディング STATE   … 通知済みの記録用
 //   Cron Triggers: * * * * *
 
@@ -16,9 +16,8 @@ const WORKFLOW = 'fetch-tob.yml';
 const APP_URL = 'https://v6lander-droid.github.io/tob-tracker/';
 const TDNET = 'https://www.release.tdnet.info/inbs/';
 const UA = 'Mozilla/5.0 (tob-tracker watcher; personal use; polling every 1min)';
-const EDINET_API = 'https://api.edinet-fsa.go.jp/api/v2/';
 const E_WORKFLOW = 'edinet-check.yml';
-const E_MAX = 40; // 1回のActions起動で渡す書類数の上限（残りは次の1分へ）
+const E_EVERY = 5; // EDINETチェックを起動する間隔（分）
 
 // 「公開買付」のバイト列（UTF-8 / Shift_JIS どちらのページでも検出できるように）
 const KEYS = [
@@ -130,34 +129,11 @@ async function push(env, info, id) {
   });
 }
 
-// ===== EDINET（大量保有報告書・変更報告書の新着チェック） =====
-// 一覧全体はJSON解析せず、docTypeCode 350 の行だけを切り出して読む（処理を軽くするため）
-function edinetList(text) {
-  const out = [];
-  const re = /"docTypeCode"\s*:\s*"350"/g;
-  let m;
-  while ((m = re.exec(text))) {
-    const s = text.lastIndexOf('{', m.index), e = text.indexOf('}', m.index);
-    if (s < 0 || e < 0) continue;
-    try { out.push(JSON.parse(text.slice(s, e + 1))); } catch (err) { /* 読めない行は飛ばす */ }
-  }
-  return out;
-}
+// ===== EDINET（大量保有報告書・変更報告書）：平日5分ごとに Actions を起動するだけ =====
 async function checkEdinet(env, t, out, dryRun) {
-  if (!env.EDINET_API_KEY) { out.edinet = 'EDINET_API_KEY 未設定'; return; }
-  const res = await fetch(`${EDINET_API}documents.json?date=${t.date}&type=2&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
-  const text = await res.text();
-  if (!res.ok || !text.includes('"results"')) throw new Error(`EDINET一覧 HTTP ${res.status} ${text.slice(0, 80)}`);
-  const key = 'eseq:' + t.date;
-  const cursor = Number(await env.STATE.get(key)) || 0;
-  const all = edinetList(text);
-  const fresh = all.filter((d) => d.seqNumber > cursor).sort((a, b) => a.seqNumber - b.seqNumber).slice(0, E_MAX);
-  const docs = fresh.filter((d) => d.xbrlFlag === '1' && (d.withdrawalStatus || '0') === '0')
-    .map((d) => ({ docID: d.docID, filerName: d.filerName, docDescription: d.docDescription, submitDateTime: d.submitDateTime }));
-  out.edinet = { 大量保有_本日: all.length, 新着: fresh.length, 確認を依頼: dryRun ? 0 : docs.length };
-  if (dryRun || !fresh.length) return;
-  if (docs.length) await dispatch(env, E_WORKFLOW, { docs: JSON.stringify(docs) });
-  await env.STATE.put(key, String(fresh[fresh.length - 1].seqNumber), { expirationTtl: 259200 });
+  if (t.m % E_EVERY !== 0) return;
+  out.edinet = dryRun ? 'EDINETチェック起動予定（確認モードのため実行せず）' : 'EDINETチェックを起動';
+  if (!dryRun) await dispatch(env, E_WORKFLOW);
 }
 
 async function check(env, { dryRun = false } = {}) {
@@ -165,7 +141,7 @@ async function check(env, { dryRun = false } = {}) {
   const out = { time: `${t.date} ${String(t.h).padStart(2, '0')}:${String(t.m).padStart(2, '0')} JST`, action: 'なし' };
   if (t.dow < 1 || t.dow > 5 || t.h < 7) { out.note = '監視時間外（平日7時〜24時）'; return out; }
 
-  // 0) EDINET（失敗してもTDnetの確認は続ける）
+  // 0) EDINET（起動に失敗してもTDnetの確認は続ける）
   try { await checkEdinet(env, t, out, dryRun); } catch (e) { out.edinetError = e.message; }
 
   // 1) TDnet当日一覧の1ページ目（新しい順）
