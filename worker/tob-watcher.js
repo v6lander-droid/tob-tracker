@@ -171,7 +171,7 @@ async function unzipHtml(u8) {
 }
 // 本文を読み、保有目的にTOB関連の語があれば {name, code, purpose} を返す
 async function edinetDoc(env, docID) {
-  const res = await fetch(`${EDINET_API}documents/${docID}?type=1&Subscription-Key=${env.EDINET_API_KEY}`);
+    const res = await fetch(`${EDINET_API}documents/${docID}?type=1&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
   if (res.status >= 500) throw new Error(`EDINET本文 HTTP ${res.status}`);
   const u8 = new Uint8Array(await res.arrayBuffer());
   if (!res.ok || u8[0] !== 0x50 || u8[1] !== 0x4b) return null; // zipでない＝本文なし
@@ -196,8 +196,7 @@ async function pushEdinet(env, d, info) {
   });
 }
 async function checkEdinet(env, t, out, dryRun) {
-  if (!env.EDINET_API_KEY) { out.edinet = 'EDINET_API_KEY 未設定'; return; }
-  const res = await fetch(`${EDINET_API}documents.json?date=${t.date}&type=2&Subscription-Key=${env.EDINET_API_KEY}`);
+  if (!env.EDINET_API_KEY) { out.edinet = 'EDINET_API_KEY 未設定';   const res = await fetch(`${EDINET_API}documents.json?date=${t.date}&type=2&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
   const text = await res.text();
   if (!res.ok || !text.includes('"results"')) throw new Error(`EDINET一覧 HTTP ${res.status} ${text.slice(0, 80)}`);
   const key = 'eseq:' + t.date;
