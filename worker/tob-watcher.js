@@ -16,6 +16,7 @@ const APP_URL = 'https://v6lander-droid.github.io/tob-tracker/';
 const TDNET = 'https://www.release.tdnet.info/inbs/';
 const UA = 'Mozilla/5.0 (tob-tracker watcher; personal use; polling every 1min)';
 const EDINET_API = 'https://api.edinet-fsa.go.jp/api/v2/';
+const EDINET_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1';
 const EDINET_VIEW = 'https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?';
 const E_MAX = 3; // 1回に本文を読む件数の上限（残りは次の1分へ）
 const E_KW = /公開買付|経営権|非公開化|完全子会社/;
@@ -172,8 +173,8 @@ async function unzipHtml(u8, names = []) {
 }
 // 本文を読み、保有目的にTOB関連の語があれば {name, code, purpose} を返す（debug=true なら調査用の情報を返す）
 async function edinetDoc(env, docID, debug = false) {
-  const res = await fetch(`${EDINET_API}documents/${docID}?type=1&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': UA } });
-  if (res.status >= 500) throw new Error(`EDINET本文 HTTP ${res.status}`);
+  const res = await fetch(`${EDINET_API}documents/${docID}?type=1&Subscription-Key=${env.EDINET_API_KEY}`, { headers: { 'User-Agent': EDINET_UA, Accept: '*/*', 'Accept-Language': 'ja' } });
+  if (!debug && !res.ok && res.status !== 404) throw new Error(`EDINET本文 HTTP ${res.status}`);
   const u8 = new Uint8Array(await res.arrayBuffer());
   const isZip = u8[0] === 0x50 && u8[1] === 0x4b;
   if (!res.ok || !isZip) return debug ? { status: res.status, isZip, head: new TextDecoder().decode(u8.slice(0, 200)) } : null;
